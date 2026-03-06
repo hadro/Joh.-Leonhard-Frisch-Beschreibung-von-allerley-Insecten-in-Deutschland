@@ -1,0 +1,25 @@
+{
+  "image": "0063_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0063.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Blat-Motte",
+    "chapter": "Von der Blat-Motte"
+  },
+  "page_context": {
+    "insect_type": "Von einigen langlebigen Weſpen",
+    "chapter": "Das erſte Capitel"
+  },
+  "entries": [
+    {
+      "scientificName": "Von einigen langlebigen Weſpen",
+      "verbatimLocality": "in= als auſſer den Häuſern",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das erſte Capitel",
+      "occurrenceRemarks": "groſſe und gemeinen Weſpen ſind auch den Kindern vor andern groſſen Fliegen ſo bekannt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$62/canvas",
+      "image": "0063_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0063.jp2.jpg"
+    }
+  ]
+}

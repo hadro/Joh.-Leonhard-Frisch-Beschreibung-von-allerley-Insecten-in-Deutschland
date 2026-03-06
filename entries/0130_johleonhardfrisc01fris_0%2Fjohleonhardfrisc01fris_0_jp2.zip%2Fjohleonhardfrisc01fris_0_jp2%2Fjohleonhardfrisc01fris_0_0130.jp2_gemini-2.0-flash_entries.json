@@ -1,0 +1,25 @@
+{
+  "image": "0130_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0130.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. II."
+  },
+  "page_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. III."
+  },
+  "entries": [
+    {
+      "scientificName": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Junio",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Papilion kriecht heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$129/canvas",
+      "image": "0130_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0130.jp2.jpg"
+    }
+  ]
+}

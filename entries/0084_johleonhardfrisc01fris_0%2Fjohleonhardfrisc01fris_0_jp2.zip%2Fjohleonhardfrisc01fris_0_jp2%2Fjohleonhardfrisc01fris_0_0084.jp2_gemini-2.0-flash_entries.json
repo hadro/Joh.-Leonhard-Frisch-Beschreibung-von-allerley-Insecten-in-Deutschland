@@ -1,0 +1,25 @@
+{
+  "image": "0084_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0084.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepffeln"
+  },
+  "page_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Weiden-Blat-Wespe"
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Eichen-Blat-Wespe",
+      "verbatimLocality": "an eine Ribbe / an der untern Seite eines Weidenblats",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Weidenblats",
+      "chapter": "Von der Weiden-Blat-Wespe",
+      "occurrenceRemarks": "Diese Wespe legt ihr Ei an eine Ribbe an der untern Seite eines Weidenblats",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$83/canvas",
+      "image": "0084_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0084.jp2.jpg"
+    }
+  ]
+}

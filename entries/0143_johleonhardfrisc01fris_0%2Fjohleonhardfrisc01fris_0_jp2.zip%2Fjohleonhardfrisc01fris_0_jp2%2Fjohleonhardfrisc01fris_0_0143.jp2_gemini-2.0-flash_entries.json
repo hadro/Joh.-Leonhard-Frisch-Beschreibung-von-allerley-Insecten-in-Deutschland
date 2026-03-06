@@ -1,0 +1,55 @@
+{
+  "image": "0143_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0143.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XII."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XII."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "am Stamm",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "Raupe sist meistens platt mit dem Bauch an der Rinde an, etwan Fuss hoch über der Erde am Stamm, mit dem Kopf unter sich",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$142/canvas",
+      "image": "0143_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0143.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Majo",
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "Sie kriechen im Majo aus den Eyern",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$142/canvas",
+      "image": "0143_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0143.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Junio oder zu Anfang des Juli",
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "Im Junio oder zu Anfang des Juli hören sie auf zu fressen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$142/canvas",
+      "image": "0143_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0143.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "an grosse Grasstångel, oder unten an die Baume, oder an den nächsten Zäunen und Fugen in den Gebäuden",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "Sie spinnt sich an grosse Grasstångel, oder unten an die Baume, oder an den nächsten Zäunen und Fugen in den Gebäuden ein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$142/canvas",
+      "image": "0143_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0143.jp2.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "image": "0209_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0209.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XIX."
+  },
+  "page_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XX."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+      "verbatimLocality": "in den Win=ckeln und Löchern der Erde und des Holzes",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XX.",
+      "occurrenceRemarks": "Die Fliege schleicht herum, wo sie ihre Eier hinlegt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$208/canvas",
+      "image": "0209_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0209.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+      "verbatimLocality": "in der Erde/oder sonst durch die Nässe",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XX.",
+      "occurrenceRemarks": "Maden in feuchten faulenden Sachen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$208/canvas",
+      "image": "0209_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0209.jp2.jpg"
+    }
+  ]
+}

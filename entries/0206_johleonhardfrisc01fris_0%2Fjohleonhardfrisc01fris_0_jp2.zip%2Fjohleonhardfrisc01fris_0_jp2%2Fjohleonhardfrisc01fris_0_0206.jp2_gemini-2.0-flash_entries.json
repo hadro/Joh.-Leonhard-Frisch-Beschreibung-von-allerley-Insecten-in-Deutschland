@@ -1,0 +1,25 @@
+{
+  "image": "0206_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0206.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der bunten Melden-Raupe",
+    "chapter": "XVII."
+  },
+  "page_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XVIII."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+      "verbatimLocality": "in einen Winckel im Garten",
+      "verbatimEventDate": "im Majo",
+      "associatedTaxa": "Klauen und Horner von dem geschlachteten Vich",
+      "chapter": "XVIII.",
+      "occurrenceRemarks": "Larven und Käfer gefunden, wo die Klauen und Hörner von dem geschlachteten Vieh zur Düngung der Weinstöcke geschüttet wurden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$205/canvas",
+      "image": "0206_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0206.jp2.jpg"
+    }
+  ]
+}

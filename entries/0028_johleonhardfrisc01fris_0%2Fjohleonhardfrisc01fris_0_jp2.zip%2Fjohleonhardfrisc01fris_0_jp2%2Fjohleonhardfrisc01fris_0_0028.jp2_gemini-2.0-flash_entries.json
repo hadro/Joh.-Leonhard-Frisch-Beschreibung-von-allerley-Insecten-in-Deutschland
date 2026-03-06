@@ -1,0 +1,14 @@
+{
+  "image": "0028_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0028.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das erste Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "entries": []
+}

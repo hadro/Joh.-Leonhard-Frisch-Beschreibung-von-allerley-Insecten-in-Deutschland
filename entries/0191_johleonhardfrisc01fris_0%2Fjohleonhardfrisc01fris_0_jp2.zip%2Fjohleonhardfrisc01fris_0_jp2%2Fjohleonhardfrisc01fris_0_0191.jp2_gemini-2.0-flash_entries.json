@@ -1,0 +1,55 @@
+{
+  "image": "0191_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0191.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "IX."
+  },
+  "page_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "X."
+  },
+  "entries": [
+    {
+      "scientificName": "Kefer-Lausen",
+      "verbatimLocality": "auf des Kefers Leib",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "X.",
+      "occurrenceRemarks": "finden in den Rohren einen Ort/ sich zu verbergen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$190/canvas",
+      "image": "0191_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0191.jp2.jpg"
+    },
+    {
+      "scientificName": "Kefer-Lausen",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Vogel",
+      "chapter": "X.",
+      "occurrenceRemarks": "finden bei einem Vogel reichlichere Nahrung",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$190/canvas",
+      "image": "0191_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0191.jp2.jpg"
+    },
+    {
+      "scientificName": "Kefer-Lausen",
+      "verbatimLocality": "auf des Refers Leib auf einem Canal",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "X.",
+      "occurrenceRemarks": "sizen fest",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$190/canvas",
+      "image": "0191_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0191.jp2.jpg"
+    },
+    {
+      "scientificName": "Kefer-Lausen",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Koth= oder Erd=Kefer",
+      "chapter": "X.",
+      "occurrenceRemarks": "Der gröste Koth= oder Erd=Kefer (den ich in vorigem 3ten Theil beschrie=ben) bis auf den kleinsten / ist meistens voll davon/ wann er alt worden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$190/canvas",
+      "image": "0191_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0191.jp2.jpg"
+    }
+  ]
+}

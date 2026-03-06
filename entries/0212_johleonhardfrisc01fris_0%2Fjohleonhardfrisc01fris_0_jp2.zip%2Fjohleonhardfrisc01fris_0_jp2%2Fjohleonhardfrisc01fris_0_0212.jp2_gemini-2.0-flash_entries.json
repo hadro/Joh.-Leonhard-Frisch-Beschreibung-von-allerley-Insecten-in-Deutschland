@@ -1,0 +1,35 @@
+{
+  "image": "0212_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0212.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der grünen Schlupf-Wespe in den ro= then Weiden-Knospen-Maden",
+    "chapter": "XXII."
+  },
+  "page_context": {
+    "insect_type": "Von der Gold-äugigen Stinck-Fliege",
+    "chapter": "Von der Gold-äugigen Stinck-Fliege."
+  },
+  "entries": [
+    {
+      "scientificName": "Gold-äugigen Stinck-Fliege",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Augusto",
+      "associatedTaxa": null,
+      "chapter": "XXIII.",
+      "occurrenceRemarks": "Wurm gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$211/canvas",
+      "image": "0212_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0212.jp2.jpg"
+    },
+    {
+      "scientificName": "Gold-äugigen Stinck-Fliege",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Zu Anfang des Septembers",
+      "associatedTaxa": null,
+      "chapter": "XXIII.",
+      "occurrenceRemarks": "spinnt er sich in ein Kugel-rundes papiernes Ei",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$211/canvas",
+      "image": "0212_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0212.jp2.jpg"
+    }
+  ]
+}

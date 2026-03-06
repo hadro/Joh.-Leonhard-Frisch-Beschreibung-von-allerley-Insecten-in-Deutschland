@@ -1,0 +1,25 @@
+{
+  "image": "0176_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0176.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem runden Blat-Kefer der grössern Art",
+    "chapter": "I."
+  },
+  "page_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "II."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grünen Kohl-Motten-Räuplein.",
+      "verbatimLocality": "Auf den Blättern des weissen Kohls/der an einem Ort steht/wo er nicht Feuchtigkeit genug hat",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Kohls",
+      "chapter": "II.",
+      "occurrenceRemarks": "Dieſes benaget die grüne Haut des Kohls/ und läſſet die weiſſe unter derſelben stehen. Ist nicht ſo häuffig als die groſſen Raupen darauf. Und spinnet sich auf den Blättern in ein weisses Gewebe/ oder Ei/ ein.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$175/canvas",
+      "image": "0176_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0176.jp2.jpg"
+    }
+  ]
+}

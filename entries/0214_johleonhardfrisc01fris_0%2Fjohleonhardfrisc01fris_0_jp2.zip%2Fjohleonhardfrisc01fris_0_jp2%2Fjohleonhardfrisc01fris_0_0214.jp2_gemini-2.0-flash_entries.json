@@ -1,0 +1,14 @@
+{
+  "image": "0214_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0214.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von einem kleinen braunen Rauplein zwischen zwei",
+    "chapter": "Von einem kleinen braunen Råuplein zwi="
+  },
+  "page_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, ic.",
+    "chapter": null
+  },
+  "entries": []
+}

@@ -1,0 +1,25 @@
+{
+  "image": "0128_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0128.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. I."
+  },
+  "page_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. II."
+  },
+  "entries": [
+    {
+      "scientificName": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Garten-Bäume",
+      "chapter": "Cap. II.",
+      "occurrenceRemarks": "Schaden an den Blättern der Garten-Bäume",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$127/canvas",
+      "image": "0128_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0128.jp2.jpg"
+    }
+  ]
+}

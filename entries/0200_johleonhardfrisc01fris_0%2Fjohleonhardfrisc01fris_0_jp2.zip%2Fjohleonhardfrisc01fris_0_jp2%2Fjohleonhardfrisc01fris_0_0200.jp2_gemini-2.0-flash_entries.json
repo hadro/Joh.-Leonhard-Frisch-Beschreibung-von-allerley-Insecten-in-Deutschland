@@ -1,0 +1,14 @@
+{
+  "image": "0200_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0200.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den langschwängigen Maden im Mist-Waffer ıc?",
+    "chapter": "XIII."
+  },
+  "page_context": {
+    "insect_type": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+    "chapter": "XIV."
+  },
+  "entries": []
+}

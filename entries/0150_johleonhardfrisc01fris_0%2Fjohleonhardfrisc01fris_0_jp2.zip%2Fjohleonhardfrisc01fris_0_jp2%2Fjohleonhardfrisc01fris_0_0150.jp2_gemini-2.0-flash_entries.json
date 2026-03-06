@@ -1,0 +1,25 @@
+{
+  "image": "0150_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0150.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XVI."
+  },
+  "page_context": {
+    "insect_type": "Motten=Fliege",
+    "chapter": "XVI."
+  },
+  "entries": [
+    {
+      "scientificName": "Motten=Fliege",
+      "verbatimLocality": "zwischen der Haut der weichen Melden=Blätter",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Melden=Blätter",
+      "chapter": "XVI. \nVon dem Rauplein zwischen der Haut der \nschwarzen Melden=Blätter und seiner Mot=\nten=Fliege",
+      "occurrenceRemarks": "Rauplein frißt das grüne heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$149/canvas",
+      "image": "0150_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0150.jp2.jpg"
+    }
+  ]
+}

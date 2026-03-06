@@ -1,0 +1,35 @@
+{
+  "image": "0210_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0210.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XX."
+  },
+  "page_context": {
+    "insect_type": "Von den rothen Weiden-Knofpen-Maden, und ꝛc.",
+    "chapter": "XXI."
+  },
+  "entries": [
+    {
+      "scientificName": "Von den rothen Weiden-Knofpen-Maden, und der Fliege daraus.",
+      "verbatimLocality": "im Garten",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XXI.",
+      "occurrenceRemarks": "Sie bleiben im Garten eine ziemliche Zeit mit dem Hintern aneinander hangen/wie Seiden-Würme",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$209/canvas",
+      "image": "0210_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0210.jp2.jpg"
+    },
+    {
+      "scientificName": "Von den rothen Weiden-Knofpen-Maden, und der Fliege daraus.",
+      "verbatimLocality": "Weiden",
+      "verbatimEventDate": "im Frühling",
+      "associatedTaxa": null,
+      "chapter": "XXI.",
+      "occurrenceRemarks": "wann die Weiden im Frühling treiben, sezt eine kleine Fliege ihre Eier daran/ aus welchen rohtliche kleine Maden werden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$209/canvas",
+      "image": "0210_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0210.jp2.jpg"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "image": "0125_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0125.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+    "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird."
+  },
+  "page_context": {
+    "insect_type": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+    "chapter": "III."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "des Gartens unter die Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Larve gräbt sich unter die Erde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$124/canvas",
+      "image": "0125_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0125.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Julio oder Augusto",
+      "associatedTaxa": null,
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Männchen findet man im Julio oder Augusto häufig tot, versteckt unter dem Gras",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$124/canvas",
+      "image": "0125_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0125.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "in die Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Weibchen kriecht nach der Eiablage in die Erde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$124/canvas",
+      "image": "0125_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0125.jp2.jpg"
+    }
+  ]
+}

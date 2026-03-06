@@ -1,0 +1,35 @@
+{
+  "image": "0036_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0036.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+    "chapter": "unknown"
+  },
+  "page_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Zeit des Maji bis in den Junium",
+      "associatedTaxa": "Baum=Wanzen",
+      "chapter": null,
+      "occurrenceRemarks": "Spätlinge von diesen Raupen, so über die Zeit des Maji bis in den Junium bleiben, werden von Baum=Wanzen angegriffen und getödtet",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$35/canvas",
+      "image": "0036_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0036.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der gelb-zottigen Castanien-Raupe",
+      "verbatimLocality": "auf den wilden Castanien=Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Castanien=Bäumen",
+      "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion.",
+      "occurrenceRemarks": "häuffig gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$35/canvas",
+      "image": "0036_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0036.jp2.jpg"
+    }
+  ]
+}

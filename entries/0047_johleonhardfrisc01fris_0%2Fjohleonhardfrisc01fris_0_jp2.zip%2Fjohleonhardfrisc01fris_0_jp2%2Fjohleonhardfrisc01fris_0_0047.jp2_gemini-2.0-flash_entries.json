@@ -1,0 +1,35 @@
+{
+  "image": "0047_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0047.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der schlänglichen weissen Erd-Made",
+    "chapter": "IX."
+  },
+  "page_context": {
+    "insect_type": "Von den rauhen Fleisch= und Speck= Würmern, und daraus kommen= den schwarken Käfern.",
+    "chapter": "Jese Würmer sind Castanien=braun, wann sie etwas erwachsen [Tab.X.]"
+  },
+  "entries": [
+    {
+      "scientificName": "Von der schlänglichen weissen Erd-Made",
+      "verbatimLocality": "in feuchter Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Mist",
+      "chapter": "IX.",
+      "occurrenceRemarks": "Sie lebt in feuchter Erde, die etwas fett ist vom Mist",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$46/canvas",
+      "image": "0047_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0047.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der schlänglichen weissen Erd-Made",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Im Frühling",
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Im Frühling kriecht eine Fliege heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$46/canvas",
+      "image": "0047_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0047.jp2.jpg"
+    }
+  ]
+}

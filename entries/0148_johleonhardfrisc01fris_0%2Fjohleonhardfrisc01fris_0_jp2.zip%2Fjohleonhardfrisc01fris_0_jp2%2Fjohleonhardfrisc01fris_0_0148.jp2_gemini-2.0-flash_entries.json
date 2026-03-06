@@ -1,0 +1,25 @@
+{
+  "image": "0148_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0148.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XIV."
+  },
+  "page_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XIV."
+  },
+  "entries": [
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Im Majo",
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Papilionen oder Motten=Fliegen kriechen aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$147/canvas",
+      "image": "0148_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0148.jp2.jpg"
+    }
+  ]
+}

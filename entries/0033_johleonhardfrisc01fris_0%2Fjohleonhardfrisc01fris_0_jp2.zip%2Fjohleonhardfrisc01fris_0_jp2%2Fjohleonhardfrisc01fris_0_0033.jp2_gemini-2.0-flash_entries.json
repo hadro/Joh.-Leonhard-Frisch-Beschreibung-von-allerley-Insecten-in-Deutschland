@@ -1,0 +1,45 @@
+{
+  "image": "0033_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0033.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Thier=Garten",
+      "verbatimEventDate": "vergangenen Jahr",
+      "associatedTaxa": "Eichen",
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Thier=Garten mit einigen alten Eichen, und die vielen benachbarten Gärten, haben von diesem Insect immer einen solchen Zuwachs, daß davon wol eine starcke Colonie hat weg gehen können, sonderlich da im vergangenen Jahr wegen der Hike dieselben mehr als jemahls sich vermehret haben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$32/canvas",
+      "image": "0033_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0033.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "benachbarten Gärten",
+      "verbatimEventDate": "vergangenen Jahr",
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Thier=Garten mit einigen alten Eichen, und die vielen benachbarten Gärten, haben von diesem Insect immer einen solchen Zuwachs, daß davon wol eine starcke Colonie hat weg gehen können, sonderlich da im vergangenen Jahr wegen der Hike dieselben mehr als jemahls sich vermehret haben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$32/canvas",
+      "image": "0033_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0033.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "auf die Linden",
+      "verbatimEventDate": "im Julio",
+      "associatedTaxa": "Linden",
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Papiliones dieser Linden=Raupen schon vergangenes Jahr im Julio auf die Linden gekommen, welche wegen der Hihe Noth gelitten, und haben da mehr als sonst ihre Eyer hingelegt, weil sie zum Voraus die künfftige Nahrung ihres Geschlechts vermerckt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$32/canvas",
+      "image": "0033_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0033.jp2.jpg"
+    }
+  ]
+}

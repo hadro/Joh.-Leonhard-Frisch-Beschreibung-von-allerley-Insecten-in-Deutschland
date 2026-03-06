@@ -1,0 +1,25 @@
+{
+  "image": "0151_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0151.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Motten=Fliege",
+    "chapter": "XVI."
+  },
+  "page_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVII."
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen Rüssel-Kefer",
+      "verbatimLocality": "auf den Weiden-Blåttern/ sonderlich auf dem gelben oder rohten die etwas zu trocken stehen",
+      "verbatimEventDate": "Im Julio",
+      "associatedTaxa": "Weiden",
+      "chapter": "XVII.",
+      "occurrenceRemarks": "Man findet diese kleine Rüssel=Kefer auf den Weiden-Blåttern wann der neue Safft und Trieb der Weiden kommt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$150/canvas",
+      "image": "0151_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0151.jp2.jpg"
+    }
+  ]
+}

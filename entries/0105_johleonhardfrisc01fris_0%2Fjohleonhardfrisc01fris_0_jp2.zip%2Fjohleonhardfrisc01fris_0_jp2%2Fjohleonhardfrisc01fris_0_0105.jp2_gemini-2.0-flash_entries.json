@@ -1,0 +1,35 @@
+{
+  "image": "0105_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0105.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Till-Raupe,und ihrem Zweifalter.",
+    "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter."
+  },
+  "page_context": {
+    "insect_type": "Von der Wolfs=Milch Raupe, und ihrem Zweifalter.",
+    "chapter": "XII."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Wolfs=Milch Raupe, und ihrem Zweifalter.",
+      "verbatimLocality": "auf magern Plätzen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Wolfs Milch",
+      "chapter": "XII.",
+      "occurrenceRemarks": "Wo dieſes Kraut auf magern Plätzen stehet / wird es von dieſer Raupe abgefreſſen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$104/canvas",
+      "image": "0105_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0105.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Wolfs=Milch Raupe, und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "Ich hab ſie auf zweierlei Art gezeichnet [Tab. XI, f. 3,] gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$104/canvas",
+      "image": "0105_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0105.jp2.jpg"
+    }
+  ]
+}

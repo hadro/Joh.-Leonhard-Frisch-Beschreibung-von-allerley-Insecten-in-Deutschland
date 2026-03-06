@@ -1,0 +1,25 @@
+{
+  "image": "0211_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0211.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den rothen Weiden-Knofpen-Maden, und ꝛc.",
+    "chapter": "XXI."
+  },
+  "page_context": {
+    "insect_type": "Von der grünen Schlupf-Wespe in den ro= then Weiden-Knospen-Maden",
+    "chapter": "XXII."
+  },
+  "entries": [
+    {
+      "scientificName": "grünen Schlupf-Wespe",
+      "verbatimLocality": "in vorgemeldten rothen Weiden-Knospen-Maden",
+      "verbatimEventDate": null,
+      "associatedTaxa": "rothen Weiden-Knospen-Maden",
+      "chapter": "XXII.",
+      "occurrenceRemarks": "Schlupf-Wespen sind grün",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$210/canvas",
+      "image": "0211_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0211.jp2.jpg"
+    }
+  ]
+}

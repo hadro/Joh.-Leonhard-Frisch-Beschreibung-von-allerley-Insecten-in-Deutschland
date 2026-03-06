@@ -1,0 +1,14 @@
+{
+  "image": "0162_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0162.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "XIII."
+  },
+  "page_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "X"
+  },
+  "entries": []
+}

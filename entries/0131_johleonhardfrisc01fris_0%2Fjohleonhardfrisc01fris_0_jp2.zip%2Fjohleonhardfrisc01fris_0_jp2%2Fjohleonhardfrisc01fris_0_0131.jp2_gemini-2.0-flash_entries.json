@@ -1,0 +1,65 @@
+{
+  "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. III."
+  },
+  "page_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. III."
+  },
+  "entries": [
+    {
+      "scientificName": "bunte Winter-Raupe",
+      "verbatimLocality": "an den äussersten Zweigen",
+      "verbatimEventDate": "Winter",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Gärtner kann die Bäume leichtlich von diesem Ungeziefer reinigen, wenn er die dürren Blätter herabnimmt, ehe die Baume ausschlagen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$130/canvas",
+      "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg"
+    },
+    {
+      "scientificName": "bunte Winter-Raupe",
+      "verbatimLocality": "an den äussersten Zweigen",
+      "verbatimEventDate": "Frühling",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Gärtner kann die Bäume leichtlich von diesem Ungeziefer reinigen, wenn er die dürren Blätter herabnimmt, ehe die Baume ausschlagen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$130/canvas",
+      "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg"
+    },
+    {
+      "scientificName": "bunte Winter-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Anno 1709. und 1716.",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Sie bleiben in diesen zusammen gezogenen Blättern auch in der größten Kålte lebendig, so daß sie in den ungemein kalten Wintern Anno 1709. und 1716. nicht erfroren sind.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$130/canvas",
+      "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg"
+    },
+    {
+      "scientificName": "bunte Winter-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Augusto",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Jungen kriechen aus, bohren Löchlein durch den Pelz worunter sie liegen, und fångt eine jede an das Blat, worauf sie ausgekrochen, zu benagen.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$130/canvas",
+      "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg"
+    },
+    {
+      "scientificName": "bunte Winter-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Nach Sommer",
+      "associatedTaxa": null,
+      "chapter": "Cap. III.",
+      "occurrenceRemarks": "Im Nach Sommer ben einigen warmen Stunden des Tags heraus gekrochen sind.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$130/canvas",
+      "image": "0131_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0131.jp2.jpg"
+    }
+  ]
+}

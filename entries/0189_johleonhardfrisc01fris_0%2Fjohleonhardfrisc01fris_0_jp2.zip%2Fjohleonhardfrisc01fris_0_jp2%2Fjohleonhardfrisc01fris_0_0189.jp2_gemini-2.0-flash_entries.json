@@ -1,0 +1,25 @@
+{
+  "image": "0189_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0189.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "VIII."
+  },
+  "page_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "IX."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": "in dem Mist",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Erd= und Mist-Kefern",
+      "chapter": "IX. — Von der lauffenden Kefer=Laus\nauf den Erd= und Mist-Kefern.",
+      "occurrenceRemarks": "Lause lauffen in dem Mist håuffig und schnell herum/ durch die Löcher/ so von allerlei Insecten darein gebohret worden; seßen sich an demselben/ und vermehren sich starck",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$188/canvas",
+      "image": "0189_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0189.jp2.jpg"
+    }
+  ]
+}

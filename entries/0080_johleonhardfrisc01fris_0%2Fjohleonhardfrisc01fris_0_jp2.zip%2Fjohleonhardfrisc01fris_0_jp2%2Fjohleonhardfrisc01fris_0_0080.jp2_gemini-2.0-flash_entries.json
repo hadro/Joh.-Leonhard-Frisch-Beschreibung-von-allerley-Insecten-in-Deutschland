@@ -1,0 +1,45 @@
+{
+  "image": "0080_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0080.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln"
+  },
+  "page_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln"
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Eichen-Blat-Wespe",
+      "verbatimLocality": "in den Gall-Aepfeln",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln",
+      "occurrenceRemarks": "Ich habe noch nie gefunden, daß ein solches insect über ein Jahr alt wird.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$79/canvas",
+      "image": "0080_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0080.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Eichen-Blat-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln",
+      "occurrenceRemarks": "Indem ich dieses schreibe/ habe ich einen Gall Apfel geöffnet/ in welchem ich eine braune Motte fand. Welche aber nicht darinnen wie Die Weſpe groß worden, sondern nachdem dieſe heraus/ erst hinein gefros chen.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$79/canvas",
+      "image": "0080_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0080.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Eichen-Blat-Wespe",
+      "verbatimLocality": "in den Gall-Aepfeln aus andern Theilen der Welt",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln",
+      "occurrenceRemarks": "Herr Leewenhoek bezeugt, daß er auch in den Gall-Aepfeln aus andern Theilen der Welt/doch immer dergleichen Wespe gefunden/ als bey uns darinnen ist",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$79/canvas",
+      "image": "0080_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0080.jp2.jpg"
+    }
+  ]
+}

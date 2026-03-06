@@ -1,0 +1,25 @@
+{
+  "image": "0152_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0152.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVII."
+  },
+  "page_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen Rüssel-Kefer",
+      "verbatimLocality": "auf manchem Blat",
+      "verbatimEventDate": "im Augusto",
+      "associatedTaxa": null,
+      "chapter": "XVII.",
+      "occurrenceRemarks": "Man sieht die Flecken schon starck, und werden immer grösser",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$151/canvas",
+      "image": "0152_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0152.jp2.jpg"
+    }
+  ]
+}

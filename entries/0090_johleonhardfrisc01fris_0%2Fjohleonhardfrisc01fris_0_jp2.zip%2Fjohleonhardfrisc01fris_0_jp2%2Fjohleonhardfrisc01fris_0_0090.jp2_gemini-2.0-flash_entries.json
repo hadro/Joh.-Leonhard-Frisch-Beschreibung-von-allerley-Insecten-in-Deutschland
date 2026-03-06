@@ -1,0 +1,25 @@
+{
+  "image": "0090_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0090.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groffen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groffen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "entries": [
+    {
+      "scientificName": "groffen ganz schwarzen Waffer=Kåfer",
+      "verbatimLocality": "aus dem Waſſer",
+      "verbatimEventDate": "mitten im Sommer/nemlich im Julio",
+      "associatedTaxa": "Kuh Koht",
+      "chapter": "VII.",
+      "occurrenceRemarks": "Larve kriecht im Julio aus dem Wasser und unter einen Koht-Hauffen, sonderlich unter den Kuh Koht",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$89/canvas",
+      "image": "0090_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0090.jp2.jpg"
+    }
+  ]
+}

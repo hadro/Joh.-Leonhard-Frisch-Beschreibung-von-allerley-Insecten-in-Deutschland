@@ -1,0 +1,45 @@
+{
+  "image": "0205_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0205.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der bunten Melden-Raupe",
+    "chapter": "XVII."
+  },
+  "page_context": {
+    "insect_type": "Von der bunten Melden-Raupe",
+    "chapter": "XVII."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der bunten Melden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Junio",
+      "associatedTaxa": null,
+      "chapter": "XVII.",
+      "occurrenceRemarks": "Die erste Brut kriecht im Junio aus / und legt Eier",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$204/canvas",
+      "image": "0205_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0205.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der bunten Melden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "September",
+      "associatedTaxa": null,
+      "chapter": "XVII.",
+      "occurrenceRemarks": "Die Raupen spinnen sich im September ein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$204/canvas",
+      "image": "0205_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0205.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der bunten Melden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Frühling",
+      "associatedTaxa": null,
+      "chapter": "XVII.",
+      "occurrenceRemarks": "Die Raupen kriechen im Frühling darauf erst aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$204/canvas",
+      "image": "0205_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0205.jp2.jpg"
+    }
+  ]
+}

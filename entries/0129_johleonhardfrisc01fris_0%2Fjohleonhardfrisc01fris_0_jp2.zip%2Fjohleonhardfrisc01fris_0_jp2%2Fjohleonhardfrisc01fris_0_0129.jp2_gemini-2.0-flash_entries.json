@@ -1,0 +1,35 @@
+{
+  "image": "0129_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0129.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. II."
+  },
+  "page_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. II."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunte Winter-Raupe",
+      "verbatimLocality": "auf andern Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Cap. II.",
+      "occurrenceRemarks": "Sie siht auch auf andern Bäumen/ und ist zugleich eine Wald-Raupe/ als auf Linden/ Weiden und andern.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$128/canvas",
+      "image": "0129_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0129.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunte Winter-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Rosen=Blätter",
+      "chapter": "Cap. II.",
+      "occurrenceRemarks": "Baum schont/ und so gar die Rosen=Blätter und andere Gewächse benagt.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$128/canvas",
+      "image": "0129_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0129.jp2.jpg"
+    }
+  ]
+}

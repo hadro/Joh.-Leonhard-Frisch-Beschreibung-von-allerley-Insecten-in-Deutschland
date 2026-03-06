@@ -1,0 +1,14 @@
+{
+  "image": "0156_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0156.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Raubfliege mit der Schwanz-Zange",
+    "chapter": "XIX."
+  },
+  "page_context": {
+    "insect_type": "Raubfliege mit der Schwanz-Zange",
+    "chapter": "XX."
+  },
+  "entries": []
+}

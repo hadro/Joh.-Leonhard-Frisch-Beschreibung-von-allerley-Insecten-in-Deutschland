@@ -1,0 +1,35 @@
+{
+  "image": "0096_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0096.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VIII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VIII."
+  },
+  "entries": [
+    {
+      "scientificName": "groſſen ſchwarzen Waſſer-Kåfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VIII.",
+      "occurrenceRemarks": "Kåfer einer råuberiſchen Art; gelb=geſaumte fraß dem andern gang ſchwarzen den ganzen Bauch über Nacht aus; fraß seinem eigenen Weiblein den Unterleib aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$95/canvas",
+      "image": "0096_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0096.jp2.jpg"
+    },
+    {
+      "scientificName": "groſſen ſchwarzen Waſſer-Kåfer",
+      "verbatimLocality": "Teich",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Fiſche",
+      "chapter": "VIII.",
+      "occurrenceRemarks": "Ich habe einsmahls einen Teich fiſchen ſehen / darinnen unter andern Fiſche gefangen wurden/ welche an unterſchiedlichen Orten alſo lebendig beſchådigt waren",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$95/canvas",
+      "image": "0096_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0096.jp2.jpg"
+    }
+  ]
+}

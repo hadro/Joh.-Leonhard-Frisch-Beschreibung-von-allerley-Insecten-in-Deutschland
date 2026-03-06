@@ -1,0 +1,35 @@
+{
+  "image": "0037_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0037.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion."
+  },
+  "page_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der gelb-zottigen Castanien-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "gegen das Ende des Julii",
+      "associatedTaxa": null,
+      "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion.",
+      "occurrenceRemarks": "Sie spinnet sich gegen das Ende des Julii ein.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$36/canvas",
+      "image": "0037_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0037.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der gelb-zottigen Castanien-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "veſpæ Ichneumones",
+      "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion.",
+      "occurrenceRemarks": "Wann sie dann kranck ist, weil sie die so genannten veſpæ Ichneumones, eine kleine Wespen=Art, oder auch eine Art Schmeiß=Fliegen mit Maden bessekt, welche Maden sie innen bey lebendigem Leibe mit sich herum trägt, und meistens bis nach dem Einspinnen behält, so wird sie bis etwan auf die obern Haar-Zotten sehr kahl am Leib.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$36/canvas",
+      "image": "0037_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0037.jp2.jpg"
+    }
+  ]
+}

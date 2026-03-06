@@ -1,0 +1,65 @@
+{
+  "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "IX."
+  },
+  "page_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "IX."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Die Jungen siken an allen einwarts gehenden Theilen als Schuppen aneinander",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$189/canvas",
+      "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Die Grossern lauffen immer herum/ und suchen/wo sie wieder einen porum oder Deffnung der harten Haut finden mågen.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$189/canvas",
+      "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "So bald sie oben oder sonst an einen Ort kommen/wo sie der Kefer mit den Füssen erreichen kan/so schabt er sie herab.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$189/canvas",
+      "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Wann der Kefer todt ist/lauffen die ältesten von ihm weg/viel bleiben auf ihm / und sterben nach langem hin und her kriechen und Safftsuchen des andern Tags auch.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$189/canvas",
+      "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Läuse auch an den Canarien=Vögeln zu seyn pflegen/dieselbe mit solchen starck riechendem Schnupf-Toback zu vertreiben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$189/canvas",
+      "image": "0190_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0190.jp2.jpg"
+    }
+  ]
+}

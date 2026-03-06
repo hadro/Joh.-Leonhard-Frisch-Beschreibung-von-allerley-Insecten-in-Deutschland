@@ -1,0 +1,45 @@
+{
+  "image": "0139_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0139.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "X."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "X."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "in der aufgeschlossenen Blüte",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "X.",
+      "occurrenceRemarks": "Raupe verzehret die grünen kleinen Stängel",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$138/canvas",
+      "image": "0139_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0139.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "um Johann. Bapt.",
+      "associatedTaxa": null,
+      "chapter": "X.",
+      "occurrenceRemarks": "Die meisten Raupen spinnen sich ein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$138/canvas",
+      "image": "0139_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0139.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Julio",
+      "associatedTaxa": null,
+      "chapter": "X.",
+      "occurrenceRemarks": "Ein kleiner Papilion kriecht aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$138/canvas",
+      "image": "0139_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0139.jp2.jpg"
+    }
+  ]
+}

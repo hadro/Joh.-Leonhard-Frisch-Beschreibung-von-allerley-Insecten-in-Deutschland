@@ -1,0 +1,55 @@
+{
+  "image": "0031_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0031.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Anfang des Monats Julii",
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Raupen meistens schon eingesponnen/ daß sie Zweyfalter werden/ und kriechen auch in diesem Monat noch aus ihren Hülsen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$30/canvas",
+      "image": "0031_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0031.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "das folgende Jahr im Frühling",
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Die Jungen aber kriechen erst das folgende Jahr im Frühling aus den Eyern/ wann die Blätter schon ziemlich heraus sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$30/canvas",
+      "image": "0031_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0031.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Gärten und Wäldern",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Raupe in Gärten und Wäldern so gemein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$30/canvas",
+      "image": "0031_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0031.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Neustadt an Berlin",
+      "verbatimEventDate": "Dieses 1720ste Jahr",
+      "associatedTaxa": "Linden",
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Raupen haben die lustige Linden=Allée im Majo und Junio gans kahl gemacht",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$30/canvas",
+      "image": "0031_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0031.jp2.jpg"
+    }
+  ]
+}

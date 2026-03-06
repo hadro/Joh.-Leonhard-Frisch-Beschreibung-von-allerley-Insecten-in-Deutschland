@@ -1,0 +1,35 @@
+{
+  "image": "0177_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0177.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "II."
+  },
+  "page_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "III."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grünen Kohl-Motten-Räuplein.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Kohl-Laus",
+      "chapter": "III.",
+      "occurrenceRemarks": "Die Kohl-Laus ist nicht von diesen Schlupf= Wefpen frei",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$176/canvas",
+      "image": "0177_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0177.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grünen Kohl-Motten-Räuplein.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III.",
+      "occurrenceRemarks": "Sie legen ein einiges Ei auf ein solches Räuplein/dessen Made sich in das Räuplein durch einen ausgedehnten porum hinein bohrt/desselben Safft/ so lang es frisst/ geniesst/ und wann es sich eins gesponnen und in die Pupen=Haut verborgen hat/ hernach gang verzehrt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$176/canvas",
+      "image": "0177_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0177.jp2.jpg"
+    }
+  ]
+}

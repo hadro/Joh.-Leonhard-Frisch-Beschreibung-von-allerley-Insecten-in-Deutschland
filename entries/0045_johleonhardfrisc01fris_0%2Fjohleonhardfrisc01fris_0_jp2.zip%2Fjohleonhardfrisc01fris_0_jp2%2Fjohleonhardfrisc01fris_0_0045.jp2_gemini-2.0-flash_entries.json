@@ -1,0 +1,35 @@
+{
+  "image": "0045_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0045.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den kleinen Baum-Blût-Maden.",
+    "chapter": null
+  },
+  "page_context": {
+    "insect_type": "Von der kleinen Baum-und Blût-Made.",
+    "chapter": null
+  },
+  "entries": [
+    {
+      "scientificName": "Von der kleinen Baum-und Blût-Made.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Apffel=Baum",
+      "chapter": null,
+      "occurrenceRemarks": "Je schwächer ein Apffel=Baum ist Früchte zu tragen, und doch viel Blute hat, je mehr hab ich dergleichen Käfer gefunden, so daß offt unter 20.Blüten kaum eine gewesen, da nicht einer dariñen gesteckt.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$44/canvas",
+      "image": "0045_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0045.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der kleinen Baum-und Blût-Made.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Baum",
+      "chapter": null,
+      "occurrenceRemarks": "Wo hingegen die Blüten gesund, und durch das Wetter nicht verderbt, sonderlich durch Kälte, und der Baum Krafft hat, geschieht das Gegentheil, daß man nemlich derselben wenig oder gar keine antrifft.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$44/canvas",
+      "image": "0045_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0045.jp2.jpg"
+    }
+  ]
+}

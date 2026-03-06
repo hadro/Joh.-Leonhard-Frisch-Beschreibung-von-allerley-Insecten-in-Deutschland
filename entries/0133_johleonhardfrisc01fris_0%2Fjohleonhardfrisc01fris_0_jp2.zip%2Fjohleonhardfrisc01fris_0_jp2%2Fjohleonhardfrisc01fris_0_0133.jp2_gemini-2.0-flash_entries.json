@@ -1,0 +1,55 @@
+{
+  "image": "0133_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0133.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom weiſſen Spannen=Måſſer mit ſchwar= zen und gelben Flecken/ und dem Papilion daraus.",
+    "chapter": "V."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VI."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün - gelben und schwarz-besprengten Sp. c. 15 Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Früh=Jahr",
+      "associatedTaxa": "Johannisbeer=und Stachelbeer=Laub",
+      "chapter": "V.",
+      "occurrenceRemarks": "frisst Johannisbeer=und Stachelbeer=Laub",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$132/canvas",
+      "image": "0133_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0133.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün - gelben und schwarz-besprengten Sp. c. 15 Raupe",
+      "verbatimLocality": "auf Pirsing=Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "V.",
+      "occurrenceRemarks": "man hat sie auch auf Pirsing=Bäumen gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$132/canvas",
+      "image": "0133_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0133.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün - gelben und schwarz-besprengten Sp. c. 15 Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Junio",
+      "associatedTaxa": null,
+      "chapter": "V.",
+      "occurrenceRemarks": "Wann sie sich im Junio oder eher verwandeln will, hängt sie sich mit dem Schwanz an einem Ort fest an",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$132/canvas",
+      "image": "0133_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0133.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "auf den Johannesbeer=Stauden",
+      "verbatimEventDate": "im Majo",
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "Jeße Raupe Fig. 1. hab ich auf den Johannesbeer=Stauden gefunden im Majo",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$132/canvas",
+      "image": "0133_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0133.jp2.jpg"
+    }
+  ]
+}

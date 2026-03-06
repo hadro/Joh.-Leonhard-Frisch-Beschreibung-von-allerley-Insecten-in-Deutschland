@@ -1,0 +1,45 @@
+{
+  "image": "0040_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0040.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der Spargel=Raupe, und von\ndem Creuz=Kåfer, ſo daraus\nkommt."
+  },
+  "page_context": {
+    "insect_type": "Von der Spargel=Raupe und von",
+    "chapter": "Von der Spargel=Raupe, und von\ndem Creuz=Kåfer, ſo daraus\nkommt."
+  },
+  "entries": [
+    {
+      "scientificName": "Creuz=Kåfer",
+      "verbatimLocality": "an diesem Gewächse",
+      "verbatimEventDate": "der Zeit",
+      "associatedTaxa": null,
+      "chapter": "Von der Spargel=Raupe, und von\ndem Creuz=Kåfer, ſo daraus\nkommt.",
+      "occurrenceRemarks": "kleiner Käfer, roht mit einigen ſchwarzen Puncten",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$39/canvas",
+      "image": "0040_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0040.jp2.jpg"
+    },
+    {
+      "scientificName": "Creuz=Kåfer",
+      "verbatimLocality": "vom Spargel=Kraut",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Spargel=Kraut",
+      "chapter": "Von der Spargel=Raupe, und von\ndem Creuz=Kåfer, ſo daraus\nkommt.",
+      "occurrenceRemarks": "Wann sie ihre Grösse erlanget/ so kriechet sie vom Spargel=Kraut herab/ und verbirget sich in die Erde etwan Zoll tief",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$39/canvas",
+      "image": "0040_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0040.jp2.jpg"
+    },
+    {
+      "scientificName": "Creuz=Kåfer",
+      "verbatimLocality": "in die Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der Spargel=Raupe, und von\ndem Creuz=Kåfer, ſo daraus\nkommt.",
+      "occurrenceRemarks": "Wann sie ihre Grösse erlanget/ so kriechet sie vom Spargel=Kraut herab/ und verbirget sich in die Erde etwan Zoll tief",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$39/canvas",
+      "image": "0040_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0040.jp2.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "image": "0179_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0179.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "IV."
+  },
+  "page_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "IV."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grünen Kohl-Motten-Räuplein.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Johannis Beer-Laub",
+      "chapter": "IV.",
+      "occurrenceRemarks": "hat Johannis Beer-Laub gefressen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$178/canvas",
+      "image": "0179_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0179.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grünen Kohl-Motten-Räuplein.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Brenn-Nesseln",
+      "chapter": "IV.",
+      "occurrenceRemarks": "Die Speise dieser Raupen ist zwar ordentlich ein Kraut/ das auch solche Stech=Spiken hat/ dergleichen sonderlich die Brenn-Nesseln sind/aber man findet sie auch auf andern",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$178/canvas",
+      "image": "0179_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0179.jp2.jpg"
+    }
+  ]
+}

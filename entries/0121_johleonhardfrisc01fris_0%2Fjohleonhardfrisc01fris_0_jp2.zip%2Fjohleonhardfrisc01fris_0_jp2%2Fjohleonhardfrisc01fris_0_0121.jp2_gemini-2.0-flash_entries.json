@@ -1,0 +1,35 @@
+{
+  "image": "0121_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0121.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+    "chapter": "unknown"
+  },
+  "page_context": {
+    "insect_type": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+    "chapter": "II."
+  },
+  "entries": [
+    {
+      "scientificName": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+      "verbatimLocality": "in einem Kasten",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "II.",
+      "occurrenceRemarks": "Wann fie einmahl in einem Kasten sind, kan man sie schwerlich heraus bringen, dieweil die Löcher im Holk mit dem Meel gefullt und bedeckt sind wor=innen immer junge und Eyer zurucke bleiben können, wann nicht der Ka=ſten ein ganzes Jahr ledig steht, und ausgeklopft wird.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$120/canvas",
+      "image": "0121_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0121.jp2.jpg"
+    },
+    {
+      "scientificName": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+      "verbatimLocality": "in die Baum-Rinden und in das faule Holk",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "II.",
+      "occurrenceRemarks": "Es ist also zugleich ein Holz-Wurm welcher in die Baum-Rinden und in das faule Holk nagt wo er kein Meel bekommen kan.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$120/canvas",
+      "image": "0121_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0121.jp2.jpg"
+    }
+  ]
+}

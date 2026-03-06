@@ -1,0 +1,25 @@
+{
+  "image": "0086_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0086.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Weiden-Blat-Wespe"
+  },
+  "page_context": {
+    "insect_type": "Von der Buchen-Blat-Wespe",
+    "chapter": "VI."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Buchen-Blat-Wespe",
+      "verbatimLocality": "in der Marck Brandenburg und anderswo",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Ulmbäume",
+      "chapter": "VI.",
+      "occurrenceRemarks": "Ulmbäume, die man in der Marck Brandenburg und anderswo Rüſter heißt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$85/canvas",
+      "image": "0086_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0086.jp2.jpg"
+    }
+  ]
+}

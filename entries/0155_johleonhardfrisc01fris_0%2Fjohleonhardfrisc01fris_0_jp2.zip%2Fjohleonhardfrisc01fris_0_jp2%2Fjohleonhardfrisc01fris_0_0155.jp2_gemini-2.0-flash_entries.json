@@ -1,0 +1,35 @@
+{
+  "image": "0155_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0155.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "page_context": {
+    "insect_type": "Raubfliege mit der Schwanz-Zange",
+    "chapter": "XIX."
+  },
+  "entries": [
+    {
+      "scientificName": "Raubfliege mit der Schwanz-Zange",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Rosen=Kefer",
+      "chapter": "XIX.",
+      "occurrenceRemarks": "trägt die Rosen=Kefer mit sich in der Lufft als Habichte davon",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$154/canvas",
+      "image": "0155_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0155.jp2.jpg"
+    },
+    {
+      "scientificName": "Raubfliege mit der Schwanz-Zange",
+      "verbatimLocality": "Bäume",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XIX.",
+      "occurrenceRemarks": "sezt sie sich an Bäume, die einigen Safft aus dem Rinden gehen lassen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$154/canvas",
+      "image": "0155_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0155.jp2.jpg"
+    }
+  ]
+}

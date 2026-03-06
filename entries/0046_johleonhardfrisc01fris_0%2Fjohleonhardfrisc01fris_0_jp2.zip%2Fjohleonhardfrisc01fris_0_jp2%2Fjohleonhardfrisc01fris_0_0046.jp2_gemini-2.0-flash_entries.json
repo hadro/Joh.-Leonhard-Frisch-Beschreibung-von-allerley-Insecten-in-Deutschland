@@ -1,0 +1,35 @@
+{
+  "image": "0046_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0046.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der kleinen Baum-und Blût-Made.",
+    "chapter": null
+  },
+  "page_context": {
+    "insect_type": "Von der schlänglichen weissen Erd-Made",
+    "chapter": "IX."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der schlänglichen weissen Erd-Made",
+      "verbatimLocality": "in der Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Larve kriecht in der Erde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$45/canvas",
+      "image": "0046_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0046.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der schlänglichen weissen Erd-Made",
+      "verbatimLocality": "ausser der Erd",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "IX.",
+      "occurrenceRemarks": "Larve krummet Kopf und Schwank gegen die Mitte des Bauchs, eines jenseits, das andere disseits, wechsels-weis, wie ein S und 2, und windet sich damit bald weit fort, verhindert auch, daß man",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$45/canvas",
+      "image": "0046_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0046.jp2.jpg"
+    }
+  ]
+}

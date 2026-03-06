@@ -1,0 +1,35 @@
+{
+  "image": "0087_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0087.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Buchen-Blat-Wespe",
+    "chapter": "VI."
+  },
+  "page_context": {
+    "insect_type": "Von der Buchen-Blat-Wespe",
+    "chapter": "VI."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Buchen-Blat-Wespe",
+      "verbatimLocality": "auf der obern Seite des Rüsters-Blats",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Rüsters-Blats",
+      "chapter": "VI.",
+      "occurrenceRemarks": "Ich habe sie sehr häuffig gefunden, eine Deffnung / und zwar wann das Blat noch zart und weich ist",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$86/canvas",
+      "image": "0087_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0087.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Buchen-Blat-Wespe",
+      "verbatimLocality": "in den Maden",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "Ich hab über zwanzig zugleich darin gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$86/canvas",
+      "image": "0087_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0087.jp2.jpg"
+    }
+  ]
+}

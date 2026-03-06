@@ -1,0 +1,35 @@
+{
+  "image": "0174_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0174.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "I."
+  },
+  "page_context": {
+    "insect_type": "Von dem runden Blat-Kefer der grössern Art",
+    "chapter": "I."
+  },
+  "entries": [
+    {
+      "scientificName": "runden Blat-Kefer der grössern Art",
+      "verbatimLocality": null,
+      "verbatimEventDate": "zu Anfang des Februarii",
+      "associatedTaxa": null,
+      "chapter": "I.",
+      "occurrenceRemarks": "gefunden werden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$173/canvas",
+      "image": "0174_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0174.jp2.jpg"
+    },
+    {
+      "scientificName": "runden Blat-Kefer der grössern Art",
+      "verbatimLocality": null,
+      "verbatimEventDate": "an dem ersten Marien=Fest/nemlich Mariä=Reinigung",
+      "associatedTaxa": null,
+      "chapter": "I.",
+      "occurrenceRemarks": "gefunden werden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$173/canvas",
+      "image": "0174_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0174.jp2.jpg"
+    }
+  ]
+}

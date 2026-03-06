@@ -1,0 +1,65 @@
+{
+  "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Raupe mit den Cameel=Buckeln.",
+    "chapter": "II."
+  },
+  "page_context": {
+    "insect_type": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+    "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "aus dem faulen Holz unter der Erde",
+      "verbatimEventDate": "Mitten im Sommer",
+      "associatedTaxa": "faulen Holz",
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Kefer kriecht aus der Erde, und gattet sich",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$123/canvas",
+      "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "in der Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": "faules Holz",
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Weiblein sucht faules Holz in der Erde und legt da seine Eyer hin",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$123/canvas",
+      "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "in den Stielen und dicken Zaun=Pfählen, welche tief in die Erde gegraben waren",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Ich hab die Maden so aus diesen Eyern werden, gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$123/canvas",
+      "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "in Gerber=Loge so aus Baumrinde gemacht ist",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Baumrinde",
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Ich hab die Maden so aus diesen Eyern werden, gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$123/canvas",
+      "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": "in Holz=Spånen, welche im Umgraben",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III. \n\nVom Nasen=Horn Kefer, und dem Holz=\nWurm woraus er wird.",
+      "occurrenceRemarks": "Ich hab die Maden so aus diesen Eyern werden, gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$123/canvas",
+      "image": "0124_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0124.jp2.jpg"
+    }
+  ]
+}

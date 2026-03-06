@@ -1,0 +1,35 @@
+{
+  "image": "0072_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0072.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von einigen langlebigen Weſpen",
+    "chapter": "Das vierdte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Von einigen langlebigen Weſpen",
+    "chapter": "Das fünfte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Sackwespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Thymian",
+      "chapter": "Das vierdte Capitel.",
+      "occurrenceRemarks": "Mit Honig=Waſſer, mit Zucker, und immer frischen Blumen, sonderlich dem blühenden Thymian/ hab ich sie einige Tage långer als sonsten erhalten",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$71/canvas",
+      "image": "0072_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0072.jp2.jpg"
+    },
+    {
+      "scientificName": "Sackwespe",
+      "verbatimLocality": "Löcher in die Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das vierdte Capitel.",
+      "occurrenceRemarks": "habe Löcher in die Erde wühlen sehen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$71/canvas",
+      "image": "0072_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0072.jp2.jpg"
+    }
+  ]
+}

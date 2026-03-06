@@ -1,0 +1,25 @@
+{
+  "image": "0051_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0051.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Blat-Motte.",
+    "chapter": "Von der Blat-Motte."
+  },
+  "page_context": {
+    "insect_type": "Von der Blat-Motte.",
+    "chapter": "Von der Blat-Motte."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Blat-Motte.",
+      "verbatimLocality": "auf den Blåttern der Apffel=Bäume und Pflaumen=Bäume",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Apffel=Bäume, Pflaumen=Bäume",
+      "chapter": "Von der Blat-Motte.",
+      "occurrenceRemarks": "Ich habe dieſe Art Motten meiſtens gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$50/canvas",
+      "image": "0051_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0051.jp2.jpg"
+    }
+  ]
+}

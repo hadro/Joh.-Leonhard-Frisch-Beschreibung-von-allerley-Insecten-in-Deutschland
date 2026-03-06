@@ -1,0 +1,35 @@
+{
+  "image": "0123_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0123.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Raupe mit den Cameel=Buckeln.",
+    "chapter": "II."
+  },
+  "page_context": {
+    "insect_type": "Von der Raupe mit den Cameel=Buckeln.",
+    "chapter": "II."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Raupe mit den Cameel=Buckeln.",
+      "verbatimLocality": "an den gelben Weiden",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Weiden",
+      "chapter": "II.",
+      "occurrenceRemarks": "Ich hab diese Raupe an den gelben Weiden gefunden, nicht häufig, sondern meistens etwan ein Duzend.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$122/canvas",
+      "image": "0123_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0123.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Raupe mit den Cameel=Buckeln.",
+      "verbatimLocality": "auf der Erde, unter dem Gras",
+      "verbatimEventDate": "Den 25. Julii",
+      "associatedTaxa": null,
+      "chapter": "II.",
+      "occurrenceRemarks": "Sie spinnt sich in ein dünnes Gewebe, und hefftet daran was sie bekommt, von Blättern und andern Dingen; Papilion kroch aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$122/canvas",
+      "image": "0123_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0123.jp2.jpg"
+    }
+  ]
+}

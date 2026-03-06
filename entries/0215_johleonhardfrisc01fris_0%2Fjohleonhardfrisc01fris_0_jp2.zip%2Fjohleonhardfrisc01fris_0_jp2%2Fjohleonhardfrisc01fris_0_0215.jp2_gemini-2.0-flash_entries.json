@@ -1,0 +1,35 @@
+{
+  "image": "0215_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0215.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, ic.",
+    "chapter": null
+  },
+  "page_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, &c.",
+    "chapter": "unknown"
+  },
+  "entries": [
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": "auf den Weiden und Erlen",
+      "verbatimEventDate": "Im Majo",
+      "associatedTaxa": "Weiden, Erlen",
+      "chapter": "unknown",
+      "occurrenceRemarks": "Blat-Wespe schon auf den Weiden und Erlen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$214/canvas",
+      "image": "0215_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0215.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": "auf den Erlen, auf den Weiden",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Erlen, Weiden",
+      "chapter": "unknown",
+      "occurrenceRemarks": "Larven fressen an Blättern",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$214/canvas",
+      "image": "0215_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0215.jp2.jpg"
+    }
+  ]
+}

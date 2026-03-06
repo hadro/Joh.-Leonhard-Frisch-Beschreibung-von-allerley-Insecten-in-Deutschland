@@ -1,0 +1,25 @@
+{
+  "image": "0126_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0126.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+    "chapter": "III."
+  },
+  "page_context": {
+    "insect_type": "Von den bunten Winter-Raupen, und\nvon dem Zweifalter so daraus wird.",
+    "chapter": "Cap. I."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom Nasen-Horn Kefer, und dem Holwurm c.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "III.",
+      "occurrenceRemarks": "Ich hab eines davon dessen Bauch fast über und über mit einer sonderbahren Art fest anklebenden Läuse besekt ist, zur Bestättigung verwohret. Sonst findet man auch die lauffenden Kefer-Läuse an ihm.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$125/canvas",
+      "image": "0126_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0126.jp2.jpg"
+    }
+  ]
+}

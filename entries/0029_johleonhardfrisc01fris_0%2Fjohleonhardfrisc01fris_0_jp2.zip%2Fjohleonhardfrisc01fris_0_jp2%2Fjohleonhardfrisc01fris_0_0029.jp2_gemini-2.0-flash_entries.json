@@ -1,0 +1,45 @@
+{
+  "image": "0029_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0029.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Gårten",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "schonen keines Blats, sonderlich in denen Gårten",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$28/canvas",
+      "image": "0029_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0029.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Baum",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Sie kriechen von einem Baum zum andern, wann sie denselben kahl gemacht",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$28/canvas",
+      "image": "0029_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0029.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Graß",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Wann aber keine Blätter mehr am Baum, ſo kriecht sie herab ins Graß, und spinnt sich da ein.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$28/canvas",
+      "image": "0029_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0029.jp2.jpg"
+    }
+  ]
+}

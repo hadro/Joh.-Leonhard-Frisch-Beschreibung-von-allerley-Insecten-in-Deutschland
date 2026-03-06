@@ -1,0 +1,55 @@
+{
+  "image": "0104_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0104.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Till-Raupe,und ihrem Zweifalter.",
+    "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter."
+  },
+  "page_context": {
+    "insect_type": "Von der Till-Raupe,und ihrem Zweifalter.",
+    "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Julio",
+      "associatedTaxa": null,
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Die sich im Julio also angehänget/ sind im Augufto ausgekrochen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$103/canvas",
+      "image": "0104_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0104.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Augusto",
+      "associatedTaxa": null,
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Die sich im Julio also angehänget/ sind im Augufto ausgekrochen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$103/canvas",
+      "image": "0104_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0104.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "December",
+      "associatedTaxa": null,
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Die andern nach diesem Monat kommen theils im December, theils im Februario, und spåter des folgenden Jahres heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$103/canvas",
+      "image": "0104_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0104.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Februario",
+      "associatedTaxa": null,
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Die andern nach diesem Monat kommen theils im December, theils im Februario, und spåter des folgenden Jahres heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$103/canvas",
+      "image": "0104_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0104.jp2.jpg"
+    }
+  ]
+}

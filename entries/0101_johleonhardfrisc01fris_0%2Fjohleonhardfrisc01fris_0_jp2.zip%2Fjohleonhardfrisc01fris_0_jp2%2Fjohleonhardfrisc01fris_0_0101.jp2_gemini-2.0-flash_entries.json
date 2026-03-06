@@ -1,0 +1,25 @@
+{
+  "image": "0101_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0101.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Båren-Raupe",
+    "chapter": "Von der Båren-Raupe."
+  },
+  "page_context": {
+    "insect_type": "Von der Båren-Raupe",
+    "chapter": "Von der Båren-Raupe."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Bären-Raupe",
+      "verbatimLocality": "auf der Erde",
+      "verbatimEventDate": "im Sommer",
+      "associatedTaxa": "Gras",
+      "chapter": "Von der Båren-Raupe.",
+      "occurrenceRemarks": "Sie frißt allerlei grünes auf der Erde/ auf welcher man ſie auch meiſtens findet, ſelten auf den Bäumen, ob ſie gleich die Blätter der Obſt-Bäume freſſen kan. Wann ſie ſich einſpinnt/ ſo geſchieht es im Sommer, unter dem Graſe / oder ſonſt in einem Winckel.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$100/canvas",
+      "image": "0101_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0101.jp2.jpg"
+    }
+  ]
+}

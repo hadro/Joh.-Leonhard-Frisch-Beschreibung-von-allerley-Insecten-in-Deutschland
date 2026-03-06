@@ -1,0 +1,45 @@
+{
+  "image": "0079_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0079.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der kleinen Wespe in der Zapfen-Raupen",
+    "chapter": "Von der kleinen Wespe (Ichneumone) in der Zapfen - Raupe."
+  },
+  "page_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln"
+  },
+  "entries": [
+    {
+      "scientificName": "kleine Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "vor dem Winter",
+      "associatedTaxa": null,
+      "chapter": "Von der kleinen Wespe (Ichneumone) in der Zapfen - Raupe.",
+      "occurrenceRemarks": "kriecht noch vor dem Winter heraus/ wann das Wetter warm ist, sonst bleibt sie über Winter darinnen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$78/canvas",
+      "image": "0079_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0079.jp2.jpg"
+    },
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": "an den Kirschbäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der kleinen Wespe (Ichneumone) in der Zapfen - Raupe.",
+      "occurrenceRemarks": "Dieses Gespinste als Knöpflein an/ die an solchen Bäumen sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$78/canvas",
+      "image": "0079_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0079.jp2.jpg"
+    },
+    {
+      "scientificName": "Eichen-Blat-Wespe",
+      "verbatimLocality": "in den Gall-Aepfeln",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln",
+      "occurrenceRemarks": "man Würmlein in den Gall-Aepfeln finde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$78/canvas",
+      "image": "0079_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0079.jp2.jpg"
+    }
+  ]
+}

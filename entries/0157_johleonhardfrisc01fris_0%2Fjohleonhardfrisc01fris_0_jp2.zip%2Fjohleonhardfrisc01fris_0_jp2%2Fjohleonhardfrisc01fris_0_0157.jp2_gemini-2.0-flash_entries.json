@@ -1,0 +1,35 @@
+{
+  "image": "0157_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0157.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Raubfliege mit der Schwanz-Zange",
+    "chapter": "XX."
+  },
+  "page_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "XX."
+  },
+  "entries": [
+    {
+      "scientificName": "Schwarzen Erd-Raupe",
+      "verbatimLocality": "in einigen grossen Geschirren, welche halb mit Erde gefüllt waren",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XX.",
+      "occurrenceRemarks": "Ich fand unterschiedene Löcher in der Erde, welche ich für keine andere als gemachte Löcher achten kunte, weil sie recht rund waren, und tief hinab giengen.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$156/canvas",
+      "image": "0157_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0157.jp2.jpg"
+    },
+    {
+      "scientificName": "Schwarzen Erd-Raupe",
+      "verbatimLocality": "auf den Boden des Geschirres, über. Schuh tief, an einem noch etwas feuchten klumpen Mist und Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XX.",
+      "occurrenceRemarks": "Es steckte in jedem Canal eine Raupe, und zwar im untersten Theil desselben, welcher bey allen etwas weiter war.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$156/canvas",
+      "image": "0157_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0157.jp2.jpg"
+    }
+  ]
+}

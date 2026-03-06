@@ -1,0 +1,14 @@
+{
+  "image": "0050_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0050.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den rauhen Fleisch= und Speck= Würmern, und daraus kommen= den schwarken Käfern.",
+    "chapter": "Jese Würmer sind Castanien=braun, wann sie etwas erwachsen [Tab.X.]"
+  },
+  "page_context": {
+    "insect_type": "Von der Blat-Motte.",
+    "chapter": "Von der Blat-Motte."
+  },
+  "entries": []
+}

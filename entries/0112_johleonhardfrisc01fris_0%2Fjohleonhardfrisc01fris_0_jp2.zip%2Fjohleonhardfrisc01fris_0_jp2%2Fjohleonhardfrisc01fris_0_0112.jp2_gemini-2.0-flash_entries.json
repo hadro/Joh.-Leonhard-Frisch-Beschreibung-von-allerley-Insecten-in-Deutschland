@@ -1,0 +1,14 @@
+{
+  "image": "0112_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0112.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Wolfs=Milch Raupe, und ihrem Zweifalter.",
+    "chapter": "XII."
+  },
+  "page_context": {
+    "insect_type": "Von der Wolfs=Milch Raupe, und ihrem Zweifalter.",
+    "chapter": "XII."
+  },
+  "entries": []
+}

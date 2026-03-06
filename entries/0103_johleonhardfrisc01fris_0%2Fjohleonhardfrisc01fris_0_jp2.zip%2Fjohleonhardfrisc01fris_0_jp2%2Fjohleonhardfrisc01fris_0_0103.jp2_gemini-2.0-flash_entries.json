@@ -1,0 +1,35 @@
+{
+  "image": "0103_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0103.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Båren-Raupe",
+    "chapter": "Von der Båren-Raupe."
+  },
+  "page_context": {
+    "insect_type": "Von der Till-Raupe,und ihrem Zweifalter.",
+    "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im September",
+      "associatedTaxa": "gelbe Růben=Kraut",
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Raupe frißt auch das gelbe Růben=Kraut, auf welchem ich sie im September gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$102/canvas",
+      "image": "0103_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0103.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Till-Raupe,und ihrem Zweifalter.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Julio",
+      "associatedTaxa": "Till, Fenchel",
+      "chapter": "Von der Till-Raupe,und ihrem Schwal= ben=schwänzigen Zweifalter.",
+      "occurrenceRemarks": "Sie frißt aber auch den Fenchel/ und in Ermanglung des Tills und Fenchels",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$102/canvas",
+      "image": "0103_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0103.jp2.jpg"
+    }
+  ]
+}

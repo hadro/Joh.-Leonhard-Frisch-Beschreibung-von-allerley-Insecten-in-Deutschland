@@ -1,0 +1,35 @@
+{
+  "image": "0092_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0092.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groffen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "entries": [
+    {
+      "scientificName": "groſſen ganz schwarzen Wasser=Kåfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Helfte des Auguſti",
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "kriechen ſie aus thren weiſſen Käfer=Hülſen heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$91/canvas",
+      "image": "0092_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0092.jp2.jpg"
+    },
+    {
+      "scientificName": "groſſen ganz schwarzen Wasser=Kåfer",
+      "verbatimLocality": "Waſſer",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "ſucht das nechſte Waſſer / ſollte es weg ſeyn / ſo fliegt er / wie ein ander Käfer/und ſucht ſolches Waſſer",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$91/canvas",
+      "image": "0092_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0092.jp2.jpg"
+    }
+  ]
+}

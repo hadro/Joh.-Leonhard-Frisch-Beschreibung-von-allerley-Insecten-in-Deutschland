@@ -1,0 +1,25 @@
+{
+  "image": "0145_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0145.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XII."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XII."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "an einem Baum",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XII.",
+      "occurrenceRemarks": "graue Raupe, so ich von dieser Art gefunden, nur durch Sonne und Lufft, in welcher sie an einem Baum, mehr als andre war, ihre braune Farbe verlohren haben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$144/canvas",
+      "image": "0145_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0145.jp2.jpg"
+    }
+  ]
+}

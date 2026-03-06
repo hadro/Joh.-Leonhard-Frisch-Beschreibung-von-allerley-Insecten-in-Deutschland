@@ -1,0 +1,35 @@
+{
+  "image": "0203_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0203.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom weiß-grünen Schild-Marien-Wurm mit dem stachlichen Seiten=Saum/ samt dem grünen Schild=Kefer / so dar= aus wird",
+    "chapter": "XV."
+  },
+  "page_context": {
+    "insect_type": "Vom kleinen Spannen-Meffer auf dem Till/und 2c.",
+    "chapter": "XVI."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom kleinen Spannen-Meffer auf dem Till/und 2c.",
+      "verbatimLocality": "auf dem Till",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Till",
+      "chapter": "XVI.",
+      "occurrenceRemarks": "Ich hab sie auf dem Till gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$202/canvas",
+      "image": "0203_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0203.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom weiß-grünen Schild-Marien-Wurm mit dem stachlichen Seiten=Saum/ samt dem grünen Schild=Kefer / so dar= aus wird",
+      "verbatimLocality": "Auf der Römischen Salbei",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Römischen Salbei",
+      "chapter": "XV.",
+      "occurrenceRemarks": "Die Farb dieser Würme ist bisweilen braun und schwärklich/ nachdem sie auf einem Kraut sizen. Auf der Römischen Salbei hab ich sie schwärklich gefunden / mit einem weissen Strich über den Rücken hinab",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$202/canvas",
+      "image": "0203_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0203.jp2.jpg"
+    }
+  ]
+}

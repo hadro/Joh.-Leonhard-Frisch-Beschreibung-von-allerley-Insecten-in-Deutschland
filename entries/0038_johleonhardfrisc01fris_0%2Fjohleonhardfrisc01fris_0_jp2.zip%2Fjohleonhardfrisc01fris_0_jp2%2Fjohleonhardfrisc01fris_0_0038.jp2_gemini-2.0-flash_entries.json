@@ -1,0 +1,35 @@
+{
+  "image": "0038_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0038.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion."
+  },
+  "page_context": {
+    "insect_type": "Von der gelb-zottigen Castanien-Raupe",
+    "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion."
+  },
+  "entries": [
+    {
+      "scientificName": "Von der gelb-zottigen Castanien-Raupe",
+      "verbatimLocality": "Geschirren",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion.",
+      "occurrenceRemarks": "viele, die sich in Geschirren eingesponnen, worinnen ich sie bis dahin ernährt, hab ich keine gefunden, welche sich in Blåtter oder andre Materie eingesponnen, die ich ihnen dazu gelassen, sondern alle neben an die Geschirre an, daß sie halb der Ort, halb ihr Gespinnst bedeckt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$37/canvas",
+      "image": "0038_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0038.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der gelb-zottigen Castanien-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Monat Junii",
+      "associatedTaxa": null,
+      "chapter": "Von der gelb-zottigen Castanien-\nRaupe und ihrem Papilion.",
+      "occurrenceRemarks": "Zweyfalters, welcher darinnen bis das folgende Jahr in dem Monat Junii, und also über 10. Monat ohne alle Nahrung lieget",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$37/canvas",
+      "image": "0038_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0038.jp2.jpg"
+    }
+  ]
+}

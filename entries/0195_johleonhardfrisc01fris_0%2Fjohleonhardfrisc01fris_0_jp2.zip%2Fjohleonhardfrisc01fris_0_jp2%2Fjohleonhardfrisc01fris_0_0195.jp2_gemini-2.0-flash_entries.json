@@ -1,0 +1,35 @@
+{
+  "image": "0195_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0195.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "X."
+  },
+  "page_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "XII."
+  },
+  "entries": [
+    {
+      "scientificName": "groffen Schlupf-W",
+      "verbatimLocality": "unter der Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Pillen=der groffen schwarken Koth=Kefern",
+      "chapter": "X.",
+      "occurrenceRemarks": "Schlupf=Wespen befallen die Maden der Pillen=der groffen schwarken Koth=Kefern unter der Erde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$194/canvas",
+      "image": "0195_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0195.jp2.jpg"
+    },
+    {
+      "scientificName": "groffen Schlupf-W",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Koth=Kefern",
+      "chapter": "X.",
+      "occurrenceRemarks": "Ichnevmon kriecht den alten Kefern nach, wann sie ihre Pillen fertig haben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$194/canvas",
+      "image": "0195_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0195.jp2.jpg"
+    }
+  ]
+}

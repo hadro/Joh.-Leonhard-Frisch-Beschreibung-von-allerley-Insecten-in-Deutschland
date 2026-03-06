@@ -1,0 +1,25 @@
+{
+  "image": "0154_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0154.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "page_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen Rüssel-Kefer",
+      "verbatimLocality": "tiefern Dertern",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XVIII.",
+      "occurrenceRemarks": "Erdmade kriecht aus den tiefern Dertern, wo er sich genehrt, herauf, daß ihn nur noch ein wenig Erde bedeckt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$153/canvas",
+      "image": "0154_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0154.jp2.jpg"
+    }
+  ]
+}

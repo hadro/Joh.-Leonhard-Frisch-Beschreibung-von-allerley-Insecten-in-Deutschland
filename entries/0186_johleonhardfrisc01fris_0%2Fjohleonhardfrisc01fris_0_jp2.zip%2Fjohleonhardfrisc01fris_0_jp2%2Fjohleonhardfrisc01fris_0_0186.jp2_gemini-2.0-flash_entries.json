@@ -1,0 +1,45 @@
+{
+  "image": "0186_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0186.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom groffen schwarzen Mist-Refer",
+    "chapter": "VI."
+  },
+  "page_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "VI."
+  },
+  "entries": [
+    {
+      "scientificName": "groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Herbst und über Winter",
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "Larve häutet sich in Pillen viermahl",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$185/canvas",
+      "image": "0186_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0186.jp2.jpg"
+    },
+    {
+      "scientificName": "groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Frühling",
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "schwarze Kefer kommt heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$185/canvas",
+      "image": "0186_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0186.jp2.jpg"
+    },
+    {
+      "scientificName": "groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "Kefer leben nicht långer als ein Jahr / und werden in ihrem Alter ſehr lausig",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$185/canvas",
+      "image": "0186_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0186.jp2.jpg"
+    }
+  ]
+}

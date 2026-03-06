@@ -1,0 +1,35 @@
+{
+  "image": "0159_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0159.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "XX."
+  },
+  "page_context": {
+    "insect_type": "Schwarzen Erd-Raupe",
+    "chapter": "XXI."
+  },
+  "entries": [
+    {
+      "scientificName": "Schwarzen Erd-Raupe",
+      "verbatimLocality": "in der Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XX.",
+      "occurrenceRemarks": "Weiblein sucht einen Spalt oder Tiefe in der Erde, seine Eyer damit hinein zu legen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$158/canvas",
+      "image": "0159_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0159.jp2.jpg"
+    },
+    {
+      "scientificName": "kleinern Mift-Biene",
+      "verbatimLocality": "in dem wässerigen oder flüßigen Mist",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XXI.",
+      "occurrenceRemarks": "Mist-Made welche in dem wässerigen oder flüßigen Mist gefunden wird, und einen sehr langen Schwanz hat",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$158/canvas",
+      "image": "0159_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0159.jp2.jpg"
+    }
+  ]
+}

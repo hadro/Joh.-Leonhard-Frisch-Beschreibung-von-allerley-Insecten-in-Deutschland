@@ -1,0 +1,25 @@
+{
+  "image": "0016_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0016.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Feld-Grille.",
+    "chapter": "Das erste Capitel"
+  },
+  "page_context": {
+    "insect_type": "Beschreibung der Feld=Grille.",
+    "chapter": "Das II. Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Feld=Grille",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Gras, Kraut, Körner, Saamen, Mehl, Erbsen, Kürbiß",
+      "chapter": "Das II. Capitel.",
+      "occurrenceRemarks": "Sie fressen allerley Gras und Kraut, allerley Körner und Saamen. Ich habe sie auch mit Mehl, zerdrückten Erbsen, Kürbiß",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$15/canvas",
+      "image": "0016_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0016.jp2.jpg"
+    }
+  ]
+}

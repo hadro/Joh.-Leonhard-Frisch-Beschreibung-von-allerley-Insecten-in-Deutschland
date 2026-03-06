@@ -1,0 +1,14 @@
+{
+  "image": "0196_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0196.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "XII."
+  },
+  "page_context": {
+    "insect_type": "Von einer groffen Art von Erd-Schnaken ıc.",
+    "chapter": "XII."
+  },
+  "entries": []
+}

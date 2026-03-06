@@ -1,0 +1,35 @@
+{
+  "image": "0147_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0147.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XIII."
+  },
+  "page_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XIV."
+  },
+  "entries": [
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": "auf den Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Raupen",
+      "chapter": "XIII.",
+      "occurrenceRemarks": "aus Raupen auf den Bäumen worden; kriechen wegen ihrer Verwandlung in die Erde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$146/canvas",
+      "image": "0147_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0147.jp2.jpg"
+    },
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Caprifolio",
+      "chapter": "XIV.",
+      "occurrenceRemarks": "das dritte kleine Insekt/ so ich auf dem Caprifolio gefunden hab",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$146/canvas",
+      "image": "0147_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0147.jp2.jpg"
+    }
+  ]
+}

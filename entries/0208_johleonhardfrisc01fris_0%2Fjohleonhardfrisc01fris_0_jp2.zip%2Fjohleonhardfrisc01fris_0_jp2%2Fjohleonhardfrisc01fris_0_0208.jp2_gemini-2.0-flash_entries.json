@@ -1,0 +1,25 @@
+{
+  "image": "0208_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0208.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XIX."
+  },
+  "page_context": {
+    "insect_type": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+    "chapter": "XIX."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom schwarken glatten Fett=Wurm/und dem Kefer daraus",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Junio",
+      "associatedTaxa": null,
+      "chapter": "XIX.",
+      "occurrenceRemarks": "Aurelia nimmt diese Gestalt im Junio an/verandern die weiſſe Maden-Farb in eine gelbe/ und nach einigen Tagen kriecht der Kefer heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$207/canvas",
+      "image": "0208_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0208.jp2.jpg"
+    }
+  ]
+}

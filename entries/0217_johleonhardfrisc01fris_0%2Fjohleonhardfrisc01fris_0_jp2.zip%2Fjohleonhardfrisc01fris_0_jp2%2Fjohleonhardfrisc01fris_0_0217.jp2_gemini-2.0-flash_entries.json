@@ -1,0 +1,55 @@
+{
+  "image": "0217_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0217.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, &c.",
+    "chapter": "unknown"
+  },
+  "page_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, &c.",
+    "chapter": null
+  },
+  "entries": [
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": "auf den Erlen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": null,
+      "occurrenceRemarks": "Männlein hat ungemein lange Ober=Schenckel/ und samt dem Weiblein nicht so dicke graue Hårlein/wie die so auf den Weiden sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$216/canvas",
+      "image": "0217_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0217.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": "auf den Weiden",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": null,
+      "occurrenceRemarks": "Männlein hat ungemein lange Ober=Schenckel/ und samt dem Weiblein nicht so dicke graue Hårlein/wie die so auf den Weiden sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$216/canvas",
+      "image": "0217_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0217.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Schlupf=Wespen",
+      "chapter": null,
+      "occurrenceRemarks": "Herumschlagen mit dem Leib/ geschieht bei dieser Art wegen der kleinern Schlupf=Wespen/ welche in diese Blat=Wespen ihre Junge legen; So daß eine solche Wespe die andere verzehrt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$216/canvas",
+      "image": "0217_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0217.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "schwarzen Ichneumonen",
+      "chapter": null,
+      "occurrenceRemarks": "Ich habe einmahl 16. Maden der schwarzen Ichneumonen/ und nicht von den kleinsten / aus einer solchen Raupe kriechen sehen / deren jeder sich ein dünnes Gespinnst machte/ und sich darinnen verwandelte",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$216/canvas",
+      "image": "0217_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0217.jp2.jpg"
+    }
+  ]
+}

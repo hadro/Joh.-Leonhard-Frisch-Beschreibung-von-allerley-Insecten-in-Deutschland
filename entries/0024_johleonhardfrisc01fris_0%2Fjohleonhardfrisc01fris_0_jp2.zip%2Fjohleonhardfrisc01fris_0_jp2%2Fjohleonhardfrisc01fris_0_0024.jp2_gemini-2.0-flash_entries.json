@@ -1,0 +1,25 @@
+{
+  "image": "0024_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0024.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das erste Capitel."
+  },
+  "page_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das andere Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Ringel-Raupe",
+      "verbatimLocality": "in Gårten und Wäldern",
+      "verbatimEventDate": null,
+      "associatedTaxa": "fruchtbaren Baum",
+      "chapter": "Das andere Capitel.",
+      "occurrenceRemarks": "Man findet sie auch im Wald, wann und wo nemlich in beyden Orten schwachreibende Baume wegen Alters/ oder wegen Mangel des Saffts, oder wegen Kålte und anderer Zufålle fand.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$23/canvas",
+      "image": "0024_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0024.jp2.jpg"
+    }
+  ]
+}

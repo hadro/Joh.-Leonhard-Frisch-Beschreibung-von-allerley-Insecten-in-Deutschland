@@ -1,0 +1,55 @@
+{
+  "image": "0026_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0026.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das andere Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das erste Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Winter 1709 und 1716",
+      "associatedTaxa": null,
+      "chapter": "Das andere Capitel.",
+      "occurrenceRemarks": "Strenge Winter 1709 und 1716 haben ihr nicht geschadet",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$25/canvas",
+      "image": "0026_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0026.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Gårten",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Bäume",
+      "chapter": "Das erste Capitel.",
+      "occurrenceRemarks": "beraubt alle fruchtbare Bäume in den Gårten der Blåtter",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$25/canvas",
+      "image": "0026_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0026.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Wald=Baume",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Eichen",
+      "chapter": "Das erste Capitel.",
+      "occurrenceRemarks": "die Wald=Baume nicht verschont, sonderlich die alten Eichen, an welchen man sie alle Jahr findet",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$25/canvas",
+      "image": "0026_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0026.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "Neustadt allhier zu Berlin",
+      "verbatimEventDate": "1720ste Jahr",
+      "associatedTaxa": "Linden",
+      "chapter": "Das erste Capitel.",
+      "occurrenceRemarks": "Raupen haben die lange Allée gank kahl geacht, daß sie wieder neu austreiben mußten",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$25/canvas",
+      "image": "0026_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0026.jp2.jpg"
+    }
+  ]
+}

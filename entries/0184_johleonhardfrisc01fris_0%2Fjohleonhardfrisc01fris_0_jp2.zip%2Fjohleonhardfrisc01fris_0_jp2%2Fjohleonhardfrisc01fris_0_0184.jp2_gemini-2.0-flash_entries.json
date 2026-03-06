@@ -1,0 +1,45 @@
+{
+  "image": "0184_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0184.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "V."
+  },
+  "page_context": {
+    "insect_type": "Vom grünen Kohl-Motten-Räuplein.",
+    "chapter": "V."
+  },
+  "entries": [
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Sommer",
+      "associatedTaxa": null,
+      "chapter": "V.",
+      "occurrenceRemarks": "kriechen zu einem einzigen Loch alle heraus, wann sie in der Frühlings-Zucht dieser Raupen gewesen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$183/canvas",
+      "image": "0184_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0184.jp2.jpg"
+    },
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "über Winter",
+      "associatedTaxa": null,
+      "chapter": "V.",
+      "occurrenceRemarks": "bleiben in der Pupe als Maden, wann sie aber in der Sommer-Zucht solcher Raupen sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$183/canvas",
+      "image": "0184_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0184.jp2.jpg"
+    },
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Frühling",
+      "associatedTaxa": null,
+      "chapter": "V.",
+      "occurrenceRemarks": "kriechen heraus; meistens mitten im Maji fangen sie sich an auf einander zu bewegen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$183/canvas",
+      "image": "0184_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0184.jp2.jpg"
+    }
+  ]
+}

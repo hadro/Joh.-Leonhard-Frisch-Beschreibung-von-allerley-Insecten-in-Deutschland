@@ -1,0 +1,35 @@
+{
+  "image": "0069_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0069.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von einigen langlebigen Weſpen",
+    "chapter": "Das dritte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Von einigen langlebigen Weſpen",
+    "chapter": "Das vierdte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Sackweſpe",
+      "verbatimLocality": "einen ſandigten Ort/ oder wo sonsten lockere Erde ist",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das vierdte Capitel.",
+      "occurrenceRemarks": "sucht einen Ort, um ein Loch in die Erde zu graben",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$68/canvas",
+      "image": "0069_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0069.jp2.jpg"
+    },
+    {
+      "scientificName": "Sackweſpe",
+      "verbatimLocality": "aus der Nähe",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Spinne oder Raupe",
+      "chapter": "Das vierdte Capitel.",
+      "occurrenceRemarks": "holt eine grosse Spinne oder Raupe und schleppet sie auf der Erde zu dem Loch",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$68/canvas",
+      "image": "0069_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0069.jp2.jpg"
+    }
+  ]
+}

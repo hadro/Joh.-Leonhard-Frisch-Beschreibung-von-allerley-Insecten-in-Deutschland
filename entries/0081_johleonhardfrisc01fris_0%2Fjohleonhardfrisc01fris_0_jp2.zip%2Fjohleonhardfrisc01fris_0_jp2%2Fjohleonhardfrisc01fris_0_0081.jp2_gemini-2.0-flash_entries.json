@@ -1,0 +1,25 @@
+{
+  "image": "0081_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0081.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln"
+  },
+  "page_context": {
+    "insect_type": "Von der Eichen-Blat-Wespe",
+    "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln"
+  },
+  "entries": [
+    {
+      "scientificName": "Eichen-Blat-Wespe",
+      "verbatimLocality": "an den Eichen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Gall Aepfel",
+      "chapter": "Von der Schlupf=Wespe in den Gall=Aepfeln",
+      "occurrenceRemarks": "leben nicht lang; dörfen nicht lang nach Nahrung oder nach den Gotten umher fliegen, so sie an den Eichen bald antreffen/wo so viel Gall Aepfel an den Blättern sind",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$80/canvas",
+      "image": "0081_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0081.jp2.jpg"
+    }
+  ]
+}

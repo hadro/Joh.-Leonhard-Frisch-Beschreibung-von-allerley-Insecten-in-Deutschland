@@ -1,0 +1,14 @@
+{
+  "image": "0102_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0102.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Båren-Raupe",
+    "chapter": "Von der Båren-Raupe."
+  },
+  "page_context": {
+    "insect_type": "Von der Båren-Raupe",
+    "chapter": "Von der Båren-Raupe."
+  },
+  "entries": []
+}

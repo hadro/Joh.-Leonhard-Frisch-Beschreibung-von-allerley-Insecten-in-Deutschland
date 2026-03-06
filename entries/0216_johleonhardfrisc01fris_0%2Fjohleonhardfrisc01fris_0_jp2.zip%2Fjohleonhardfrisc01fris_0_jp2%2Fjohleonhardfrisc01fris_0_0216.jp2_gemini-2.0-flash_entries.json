@@ -1,0 +1,75 @@
+{
+  "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, &c.",
+    "chapter": "unknown"
+  },
+  "page_context": {
+    "insect_type": "Von der grünen Weiden-Raupe mit 72. Falten, &c.",
+    "chapter": "unknown"
+  },
+  "entries": [
+    {
+      "scientificName": "grünen Weiden-Raupe mit 72. Falten",
+      "verbatimLocality": "auf der Erde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "liegt zusammen gekrümmt/ sonderlich auf der Erde/ wann sie herab fållt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe mit 72. Falten",
+      "verbatimLocality": null,
+      "verbatimEventDate": "jährlich zweimal",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "Es giebt jährlich zweimal solche Raupen/im Frühling und im Herbst",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe mit 72. Falten",
+      "verbatimLocality": "zwischen die Zåune/ und andere hohle Derter an den Båumen",
+      "verbatimEventDate": "zu End des Junii",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "spinnt sie sich im Sommer zu End des Junii/ zwischen die Zåune/ und andere hohle Derter an den Båumen ein/mit einem harten Nek",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    },
+    {
+      "scientificName": "grünen Weiden-Raupe mit 72. Falten",
+      "verbatimLocality": "an erhabene Derter in die Erde",
+      "verbatimEventDate": "Im Herbst",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "kriechen viel an erhabene Derter in die Erde/ und spinnen sich da mit solchen Neken ein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    },
+    {
+      "scientificName": "Blat Weſpen",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Frühling des folgenden Jahrs",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "Die sich im Herbst eingesponnen/kriechen den Frühling des folgenden Jahrs aus/und sind von den grösten Blat Weſpen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    },
+    {
+      "scientificName": "Blat Weſpen",
+      "verbatimLocality": "auf den Erlen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Erlen",
+      "chapter": "unknown",
+      "occurrenceRemarks": "Die auf den Erlen werden noch einmal so groß",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$215/canvas",
+      "image": "0216_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0216.jp2.jpg"
+    }
+  ]
+}

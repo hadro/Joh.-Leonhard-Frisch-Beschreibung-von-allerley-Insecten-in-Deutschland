@@ -1,0 +1,35 @@
+{
+  "image": "0149_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0149.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XIV."
+  },
+  "page_context": {
+    "insect_type": "kleine Schlupf-Wespe",
+    "chapter": "XVI."
+  },
+  "entries": [
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": "in solchen Blättern",
+      "verbatimEventDate": "Junio",
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Man findet sie zum zweyten mahl",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$148/canvas",
+      "image": "0149_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0149.jp2.jpg"
+    },
+    {
+      "scientificName": "kleine Schlupf-Wespe",
+      "verbatimLocality": "unter der Pflaumen Blat-Haut",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Pflaumen",
+      "chapter": "XV.",
+      "occurrenceRemarks": "Råuplein ... hat seine Nahrung",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$148/canvas",
+      "image": "0149_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0149.jp2.jpg"
+    }
+  ]
+}

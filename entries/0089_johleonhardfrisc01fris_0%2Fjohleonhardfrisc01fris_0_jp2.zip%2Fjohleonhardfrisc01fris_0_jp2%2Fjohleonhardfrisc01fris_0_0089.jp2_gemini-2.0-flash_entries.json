@@ -1,0 +1,45 @@
+{
+  "image": "0089_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0089.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groffen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groffen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "entries": [
+    {
+      "scientificName": "grossen ganz schwarzen Wasser=Käfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "Er gattet sich im Wasser/ und das Männlein bleibt auf dem Weiblein fest siken/schwimt mit demselben immer gegen die obere Fläche des Wassers Lufft zu schopffen/ und wieder auf den Grund.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$88/canvas",
+      "image": "0089_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0089.jp2.jpg"
+    },
+    {
+      "scientificName": "grossen ganz schwarzen Wasser=Käfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "Die Eyer hab ich nie gefunden/ aber die jungen von allerley Grosse sehr offt.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$88/canvas",
+      "image": "0089_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0089.jp2.jpg"
+    },
+    {
+      "scientificName": "grossen ganz schwarzen Wasser=Käfer",
+      "verbatimLocality": "in stehenden faulen Wassern/oder in Flüſſen/die langsam fliessen/ und neben her Gråben und stehendes Wasser haben",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "Die leben gern",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$88/canvas",
+      "image": "0089_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0089.jp2.jpg"
+    }
+  ]
+}

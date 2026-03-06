@@ -1,0 +1,25 @@
+{
+  "image": "0094_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0094.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VIII."
+  },
+  "entries": [
+    {
+      "scientificName": "groſſen ganz schwarzen Waffer=Kåfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "vom Augusto an bis das folgende Jahr in den Frühling",
+      "associatedTaxa": "Kohlblåttern, und andern grunen Gerwachſen",
+      "chapter": "VII.",
+      "occurrenceRemarks": "Ich habe fie zum offrern vom Augusto an/ so wol/ wann sie in meinen Geschirren sich in Käfer verwandelt / als auch, wann ich sie als Käfer aus dem Wasser gezogen/ bis das folgende Jahr in den Frühling lebendig erhalten/mit Kohlblåttern/ und andern grunen Gerwachſen, ſo lang man fie roegen der Kälte haben können",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$93/canvas",
+      "image": "0094_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0094.jp2.jpg"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "image": "0030_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0030.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Bunt-Knöpffige Garten= und Wald=Raupe",
+    "chapter": "Das zweyte Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "am Baum",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "Weiblein kriecht starck am Baum herum, und suchet einen Ort unter den Aesten oder sonst, wo es vom Regen und Wetter frey seine Eyer hinlegen môge",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$29/canvas",
+      "image": "0030_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0030.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "an den glatten jungen Obst=Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "legt es die Eyer an die Pfåhle, woran sie gebunden, sonderlich unter die Bande",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$29/canvas",
+      "image": "0030_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0030.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "an den rauhen alten Eichen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Eichen",
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "legt es die Eyer in die grossen Spalte der Rinde",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$29/canvas",
+      "image": "0030_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0030.jp2.jpg"
+    },
+    {
+      "scientificName": "Bunt-Knöpffige Garten= und Wald=Raupe",
+      "verbatimLocality": "in den Gärten an die Weingeländer, unter die Gesimse der Bilder, in die hölzerne Zaune",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das zweyte Capitel.",
+      "occurrenceRemarks": "legt Eyer wo sie sonsten die Wetter=Seite nach der Lage eines Orts vermeiden kan",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$29/canvas",
+      "image": "0030_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0030.jp2.jpg"
+    }
+  ]
+}

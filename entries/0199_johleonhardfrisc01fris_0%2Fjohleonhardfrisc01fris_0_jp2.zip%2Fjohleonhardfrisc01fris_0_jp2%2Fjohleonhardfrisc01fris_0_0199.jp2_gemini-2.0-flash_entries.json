@@ -1,0 +1,25 @@
+{
+  "image": "0199_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0199.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den langschwängigen Maden im Mist-Waffer ıc?",
+    "chapter": "XIII."
+  },
+  "page_context": {
+    "insect_type": "Von den langschwängigen Maden im Mist-Waffer ıc?",
+    "chapter": "XIII."
+  },
+  "entries": [
+    {
+      "scientificName": "Von den langschwängigen Maden im Mist-Waffer ıc?",
+      "verbatimLocality": "aus dem Wasser in einen Spalt oder Niß",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XIII.",
+      "occurrenceRemarks": "Wann sie sich verwandeln wollen/kriechen sie aus dem Wasser in einen Spalt oder Niß / oderhaͤngen sich mit dem Schwanz an.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$198/canvas",
+      "image": "0199_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0199.jp2.jpg"
+    }
+  ]
+}

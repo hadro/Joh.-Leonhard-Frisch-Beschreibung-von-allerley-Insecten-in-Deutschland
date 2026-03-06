@@ -1,0 +1,25 @@
+{
+  "image": "0153_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0153.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "page_context": {
+    "insect_type": "kleinen Rüssel-Kefer",
+    "chapter": "XVIII."
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen Rüssel-Kefer",
+      "verbatimLocality": "in der Erde",
+      "verbatimEventDate": "im Frühling",
+      "associatedTaxa": null,
+      "chapter": "XVIII.",
+      "occurrenceRemarks": "Man findet allerley Insecte, welche Theils über Winters sich darinnen genehret, und groß geworden/ Theils nur ihren Auffenthalt wegen der Kålte darinnen gehabt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$152/canvas",
+      "image": "0153_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0153.jp2.jpg"
+    }
+  ]
+}

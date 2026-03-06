@@ -1,0 +1,35 @@
+{
+  "image": "0175_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0175.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem runden Blat-Kefer der grössern Art",
+    "chapter": "I."
+  },
+  "page_context": {
+    "insect_type": "Von dem runden Blat-Kefer der grössern Art",
+    "chapter": "I."
+  },
+  "entries": [
+    {
+      "scientificName": "runden Blat-Kefer der grössern Art",
+      "verbatimLocality": "am Baum",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Würmlein, Blatläuſe",
+      "chapter": "I.",
+      "occurrenceRemarks": "Seine Speiſe ſind allerley Würmlein / die er am Baum findet/ſonderlich aber die Blatläuſe",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$174/canvas",
+      "image": "0175_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0175.jp2.jpg"
+    },
+    {
+      "scientificName": "runden Blat-Kefer der grössern Art",
+      "verbatimLocality": "an die Rinden der Bäume",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "I.",
+      "occurrenceRemarks": "Weibchen legt die Eier an die Rinden der Bäume / so gelb von Farb / und aufrecht neben einander stehen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$174/canvas",
+      "image": "0175_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0175.jp2.jpg"
+    }
+  ]
+}

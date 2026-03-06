@@ -1,0 +1,25 @@
+{
+  "image": "0134_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0134.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VI."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VI."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VI.",
+      "occurrenceRemarks": "Er flieget aber auch bey Toge, doch nur wann man ihn aufjagt, und sucht unter den Büschen immer das Dunckele.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$133/canvas",
+      "image": "0134_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0134.jp2.jpg"
+    }
+  ]
+}

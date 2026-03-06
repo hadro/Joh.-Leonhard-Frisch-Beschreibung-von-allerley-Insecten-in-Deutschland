@@ -1,0 +1,35 @@
+{
+  "image": "0188_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0188.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Vom groſſen schwarzen Miſt-Refer",
+    "chapter": "VIII."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": "unter dem Kuh=Mist auf der Gras=Weide",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Kuh=Mist",
+      "chapter": "VII.",
+      "occurrenceRemarks": "schwarze Mist=Kefer",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$187/canvas",
+      "image": "0188_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0188.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom groſſen schwarzen Miſt-Refer",
+      "verbatimLocality": "auf dem Felde",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.",
+      "occurrenceRemarks": "Pillen=Kefer, der nur auf dem Felde bleibt/ und auf feuchten Gras=Weiden: daher nicht so häufig gefunden wird",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$187/canvas",
+      "image": "0188_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0188.jp2.jpg"
+    }
+  ]
+}

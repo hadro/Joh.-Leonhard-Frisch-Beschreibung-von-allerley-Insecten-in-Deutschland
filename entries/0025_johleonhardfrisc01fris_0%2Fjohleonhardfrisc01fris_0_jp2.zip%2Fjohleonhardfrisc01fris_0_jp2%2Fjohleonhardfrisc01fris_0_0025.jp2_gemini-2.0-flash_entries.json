@@ -1,0 +1,45 @@
+{
+  "image": "0025_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0025.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das andere Capitel."
+  },
+  "page_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das andere Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Ringel-Raupe",
+      "verbatimLocality": "auf einem Baum",
+      "verbatimEventDate": "im Majo und Junio",
+      "associatedTaxa": null,
+      "chapter": "Das andere Capitel.",
+      "occurrenceRemarks": "Ihre Lebens-Zeit ist im Majo und Junio. In denselben frist sie sich groß, und geht alsdann vom Baum weg",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$24/canvas",
+      "image": "0025_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0025.jp2.jpg"
+    },
+    {
+      "scientificName": "Ringel-Raupe",
+      "verbatimLocality": "an demfelbigen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das andere Capitel.",
+      "occurrenceRemarks": "Er flieget nur bey der Nacht, und suchet einen krancken Baum oder Ast, an demfelbigen legt er seine Eyer an ein Zweiglein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$24/canvas",
+      "image": "0025_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0025.jp2.jpg"
+    },
+    {
+      "scientificName": "Ringel-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "dem Winter über",
+      "associatedTaxa": null,
+      "chapter": "Das andere Capitel.",
+      "occurrenceRemarks": "Sie bleiben also dem Winter über unverlekt hangen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$24/canvas",
+      "image": "0025_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0025.jp2.jpg"
+    }
+  ]
+}

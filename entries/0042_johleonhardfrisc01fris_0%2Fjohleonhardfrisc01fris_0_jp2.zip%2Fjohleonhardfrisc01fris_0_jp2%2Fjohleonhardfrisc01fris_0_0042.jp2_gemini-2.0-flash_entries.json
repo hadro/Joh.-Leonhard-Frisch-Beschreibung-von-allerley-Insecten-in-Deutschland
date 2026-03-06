@@ -1,0 +1,14 @@
+{
+  "image": "0042_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0042.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Spargel=Raupe und von",
+    "chapter": "Von der Spargel=Raupe, und von"
+  },
+  "page_context": {
+    "insect_type": "Von den Kås-Maden, und den Fliegen, so daraus werden.",
+    "chapter": "Von den Kås-Maden, und den Fliegen, so daraus werden."
+  },
+  "entries": []
+}

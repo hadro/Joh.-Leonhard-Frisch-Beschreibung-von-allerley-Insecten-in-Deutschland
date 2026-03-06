@@ -1,0 +1,25 @@
+{
+  "image": "0202_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0202.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+    "chapter": "XIV."
+  },
+  "page_context": {
+    "insect_type": "Vom weiß-grünen Schild-Marien-Wurm mit dem stachlichen Seiten=Saum/ samt dem grünen Schild=Kefer / so dar= aus wird",
+    "chapter": "XV."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom weiß-grünen Schild-Marien-Wurm mit dem stachlichen Seiten=Saum/ samt dem grünen Schild=Kefer / so dar= aus wird",
+      "verbatimLocality": "auf der schwarzen Melde (atriplex)",
+      "verbatimEventDate": "Ende des Junii",
+      "associatedTaxa": "Melde (atriplex)",
+      "chapter": "XV.",
+      "occurrenceRemarks": "Würme fraffen Löcher in deren Blätter",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$201/canvas",
+      "image": "0202_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0202.jp2.jpg"
+    }
+  ]
+}

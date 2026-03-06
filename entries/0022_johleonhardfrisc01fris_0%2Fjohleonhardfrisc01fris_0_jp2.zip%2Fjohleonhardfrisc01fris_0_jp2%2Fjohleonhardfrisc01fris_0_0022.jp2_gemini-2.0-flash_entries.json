@@ -1,0 +1,25 @@
+{
+  "image": "0022_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0022.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Feld=Grille.",
+    "chapter": "Das V. Capitel."
+  },
+  "page_context": {
+    "insect_type": "Beschreibung der Feld=Grille.",
+    "chapter": "Das V. Capitel."
+  },
+  "entries": [
+    {
+      "scientificName": "Beschreibung der Feld=Grille.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "Das V. Capitel.",
+      "occurrenceRemarks": "Läuse kriechen ihnen an die weichesten Derter des Leibes, ja wol gar in den Leib hinein",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$21/canvas",
+      "image": "0022_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0022.jp2.jpg"
+    }
+  ]
+}

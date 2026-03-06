@@ -1,0 +1,35 @@
+{
+  "image": "0120_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0120.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+    "chapter": null
+  },
+  "page_context": {
+    "insect_type": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+    "chapter": "unknown"
+  },
+  "entries": [
+    {
+      "scientificName": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "ein ganzes Jahr",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "Er bringet ein ganzes Jahr zu ehe er diese Aenderungen leidet, und zum Kefer wird",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$119/canvas",
+      "image": "0120_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0120.jp2.jpg"
+    },
+    {
+      "scientificName": "Von dem gelben Meel=Wurm und dem schwarzen Kefer so daraus wird.",
+      "verbatimLocality": "im Meel",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Meel",
+      "chapter": "unknown",
+      "occurrenceRemarks": "frißt er immer Meel, und låst seinen schwärzlichen Koth zurück. Er bohrt im Meel bis auf den Boden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$119/canvas",
+      "image": "0120_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0120.jp2.jpg"
+    }
+  ]
+}

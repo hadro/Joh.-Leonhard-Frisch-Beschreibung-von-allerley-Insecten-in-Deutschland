@@ -1,0 +1,45 @@
+{
+  "image": "0140_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0140.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "X."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XI."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Junio",
+      "associatedTaxa": null,
+      "chapter": "XI.",
+      "occurrenceRemarks": "Eyer gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$139/canvas",
+      "image": "0140_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0140.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Anfang des Julii",
+      "associatedTaxa": "Melden=Blåttern",
+      "chapter": "XI.",
+      "occurrenceRemarks": "junge Raupe gefunden; mit schwarzen Melden=Blåttern aufgezogen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$139/canvas",
+      "image": "0140_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0140.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Melden",
+      "chapter": "XI.",
+      "occurrenceRemarks": "frisst nicht nur Melden, sondern auch Brennessel, Flöh=Kraut, weissen Kohl, und andere Kräuter",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$139/canvas",
+      "image": "0140_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0140.jp2.jpg"
+    }
+  ]
+}

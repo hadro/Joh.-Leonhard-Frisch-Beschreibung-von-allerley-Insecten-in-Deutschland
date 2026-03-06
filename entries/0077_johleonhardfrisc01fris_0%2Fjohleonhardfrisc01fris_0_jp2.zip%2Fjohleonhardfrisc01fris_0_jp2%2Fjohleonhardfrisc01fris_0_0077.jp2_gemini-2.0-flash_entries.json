@@ -1,0 +1,35 @@
+{
+  "image": "0077_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0077.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Rück-Zapfen-Raupe",
+    "chapter": "Das fünfte Capitel."
+  },
+  "page_context": {
+    "insect_type": "Von der kleinen Wespe in der Zapfen-Raupe",
+    "chapter": "Von der kleinen Wespe (Ichneumone) in der Zapfen - Raupe."
+  },
+  "entries": [
+    {
+      "scientificName": "Rück-Zapfen-Raupe",
+      "verbatimLocality": "auf den Obst=Båumen",
+      "verbatimEventDate": "im Frühling und gegen den Herbst",
+      "associatedTaxa": null,
+      "chapter": "Das fünfte Capitel.",
+      "occurrenceRemarks": "Raupe nur einzeln gefunden; gegen den Herbst öfter gefunden bis in den November",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$76/canvas",
+      "image": "0077_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0077.jp2.jpg"
+    },
+    {
+      "scientificName": "Rück-Zapfen-Raupe",
+      "verbatimLocality": "auf den Obst-Båumen",
+      "verbatimEventDate": "im Somer",
+      "associatedTaxa": null,
+      "chapter": "Von der kleinen Wespe (Ichneumone) in der Zapfen - Raupe.",
+      "occurrenceRemarks": "Wird zum zweiten mahl belegt",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$76/canvas",
+      "image": "0077_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0077.jp2.jpg"
+    }
+  ]
+}

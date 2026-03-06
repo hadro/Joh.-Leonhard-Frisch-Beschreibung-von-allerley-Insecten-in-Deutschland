@@ -1,0 +1,55 @@
+{
+  "image": "0135_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0135.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VI."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VII."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "in den Feld Schwammen",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Feld-Schwammen",
+      "chapter": "VII.\nVon den kleinen Maden in dem Stiel und\nBulbe der Feld-Schwammen/ und von den\nFliegen/ so daraus werden.",
+      "occurrenceRemarks": "Maden leben in den Feld-Schwammen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$134/canvas",
+      "image": "0135_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0135.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "durch den Stångel oder Stiel der Feldschwammen hinab in die Bulbe, das ist, in das dicke Theil des Stiels frißt, welches in der Erde an statt der Wurzel ist",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Feldschwammen",
+      "chapter": "VII.\nVon den kleinen Maden in dem Stiel und\nBulbe der Feld-Schwammen/ und von den\nFliegen/ so daraus werden.",
+      "occurrenceRemarks": "Maden fressen sich durch den Stängel in die Bulbe der Feldschwammen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$134/canvas",
+      "image": "0135_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0135.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im O&ober",
+      "associatedTaxa": null,
+      "chapter": "VII.\nVon den kleinen Maden in dem Stiel und\nBulbe der Feld-Schwammen/ und von den\nFliegen/ so daraus werden.",
+      "occurrenceRemarks": "Maden, die im October in der Verwandlungs-Hülse sind, kriechen erst im Früh Jahr aus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$134/canvas",
+      "image": "0135_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0135.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "in ihrem schwarzen Mist und verdorbenen Marck der Bulbe",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "VII.\nVon den kleinen Maden in dem Stiel und\nBulbe der Feld-Schwammen/ und von den\nFliegen/ so daraus werden.",
+      "occurrenceRemarks": "Fliegen leben in ihrem schwarzen Mist und verdorbenen Marck der Bulbe",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$134/canvas",
+      "image": "0135_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0135.jp2.jpg"
+    }
+  ]
+}

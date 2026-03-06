@@ -1,0 +1,35 @@
+{
+  "image": "0141_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0141.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XI."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "XI."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": "in die Blätter",
+      "verbatimEventDate": "im späten Herbst",
+      "associatedTaxa": null,
+      "chapter": "XI.",
+      "occurrenceRemarks": "Sie spinnt sich im späten Herbst in die Blätter ein, und weil sie die Haare mit ins Gewebe bringt, wird es braun roth.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$140/canvas",
+      "image": "0141_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0141.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+      "verbatimLocality": null,
+      "verbatimEventDate": "April des folgenden Jahrs",
+      "associatedTaxa": null,
+      "chapter": "XI.",
+      "occurrenceRemarks": "kriecht sie aus dem Gespinnst, und aus der Verwandlungs Hülse",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$140/canvas",
+      "image": "0141_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0141.jp2.jpg"
+    }
+  ]
+}

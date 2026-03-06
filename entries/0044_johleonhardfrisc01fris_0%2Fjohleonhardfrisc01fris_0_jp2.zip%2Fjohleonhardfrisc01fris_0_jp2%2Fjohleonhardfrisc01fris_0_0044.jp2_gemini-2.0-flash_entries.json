@@ -1,0 +1,45 @@
+{
+  "image": "0044_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0044.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den Kås-Maden, und den Fliegen, so daraus werden.",
+    "chapter": "Von den Kås-Maden, und den Fliegen, so daraus werden."
+  },
+  "page_context": {
+    "insect_type": "Von den kleinen Baum-Blût-Maden.",
+    "chapter": null
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen Baum-Blût-Maden",
+      "verbatimLocality": "Apffel=Baum=Blute",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Apffel=Baum",
+      "chapter": null,
+      "occurrenceRemarks": "Maden in Apffelbaumblüten gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$43/canvas",
+      "image": "0044_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0044.jp2.jpg"
+    },
+    {
+      "scientificName": "kleinen Baum-Blût-Maden",
+      "verbatimLocality": "in jeder Blute",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": null,
+      "occurrenceRemarks": "Man findet in jeder Blute nur eine Made",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$43/canvas",
+      "image": "0044_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0044.jp2.jpg"
+    },
+    {
+      "scientificName": "kleinen Baum-Blût-Maden",
+      "verbatimLocality": "in der noch nicht aufgegangenen Baum Blute",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Baum",
+      "chapter": null,
+      "occurrenceRemarks": "Käfer allzeit in der noch nicht aufgegangenen Baum Blute",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$43/canvas",
+      "image": "0044_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0044.jp2.jpg"
+    }
+  ]
+}

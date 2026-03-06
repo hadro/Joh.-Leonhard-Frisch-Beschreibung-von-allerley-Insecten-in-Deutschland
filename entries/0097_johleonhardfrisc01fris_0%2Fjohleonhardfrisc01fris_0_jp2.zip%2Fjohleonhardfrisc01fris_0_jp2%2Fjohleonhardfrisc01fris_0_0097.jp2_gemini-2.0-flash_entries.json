@@ -1,0 +1,35 @@
+{
+  "image": "0097_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0097.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VIII."
+  },
+  "page_context": {
+    "insect_type": "Von dem groſſen ganz schwarzen Waffer=Kåfer",
+    "chapter": "VIII."
+  },
+  "entries": [
+    {
+      "scientificName": "groſſen ganz schwarzen Waffer=Kåfer",
+      "verbatimLocality": "einem todten Hund/ der etlich 1000. Schritt von andern Wsfern abgelegen/ in einer Mist-Grube lag/ die voll Wasser war",
+      "verbatimEventDate": null,
+      "associatedTaxa": "Hund",
+      "chapter": "VIII.",
+      "occurrenceRemarks": "Kåfer flogen sehr nach",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$96/canvas",
+      "image": "0097_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0097.jp2.jpg"
+    },
+    {
+      "scientificName": "groſſen ganz schwarzen Waffer=Kåfer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "November 1720",
+      "associatedTaxa": null,
+      "chapter": "VIII.",
+      "occurrenceRemarks": "kleinern Art paar weise im November gefangen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$96/canvas",
+      "image": "0097_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0097.jp2.jpg"
+    }
+  ]
+}

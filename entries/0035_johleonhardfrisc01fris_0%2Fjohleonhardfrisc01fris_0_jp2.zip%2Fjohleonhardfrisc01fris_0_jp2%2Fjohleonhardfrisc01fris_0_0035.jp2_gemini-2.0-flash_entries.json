@@ -1,0 +1,35 @@
+{
+  "image": "0035_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0035.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+    "chapter": null
+  },
+  "page_context": {
+    "insect_type": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+    "chapter": "unknown"
+  },
+  "entries": [
+    {
+      "scientificName": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "gegen das Ende des Monats May",
+      "associatedTaxa": "Weiden",
+      "chapter": "unknown",
+      "occurrenceRemarks": "spinnet sich ein; ziehet nur etliche Weiden = Blätter ein wenig zusammen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$34/canvas",
+      "image": "0035_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0035.jp2.jpg"
+    },
+    {
+      "scientificName": "Von der Gelb-Fleckigen rauhen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Junio",
+      "associatedTaxa": null,
+      "chapter": "unknown",
+      "occurrenceRemarks": "bricht ein ganz weisser Zweyfalter heraus",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$34/canvas",
+      "image": "0035_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0035.jp2.jpg"
+    }
+  ]
+}

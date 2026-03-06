@@ -1,0 +1,14 @@
+{
+  "image": "0023_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0023.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Beschreibung der Feld=Grille.",
+    "chapter": "Das V. Capitel."
+  },
+  "page_context": {
+    "insect_type": "Beschreibung der Ringel-Raupe",
+    "chapter": "Das erste Capitel."
+  },
+  "entries": []
+}

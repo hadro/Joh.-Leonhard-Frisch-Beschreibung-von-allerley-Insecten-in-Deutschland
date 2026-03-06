@@ -1,0 +1,35 @@
+{
+  "image": "0194_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0194.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "X."
+  },
+  "page_context": {
+    "insect_type": "Von den Kefer-Lausen, die auf des Kefers Leib auf",
+    "chapter": "X."
+  },
+  "entries": [
+    {
+      "scientificName": "Kefer-Laus",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Kefer",
+      "chapter": "X.",
+      "occurrenceRemarks": "Uuter so viel tausenden/die ich gesehen/hab ich noch keine gefunden/ die auf einem Kefer kleiner/als die andern/auf eben solchem Kefer gewesen. Sonst sind sie wohl kleiner auf kleinen Kefern/ aber alle zusammen/ und grösser auf den Grössern!",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$193/canvas",
+      "image": "0194_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0194.jp2.jpg"
+    },
+    {
+      "scientificName": "Kefer-Laus",
+      "verbatimLocality": null,
+      "verbatimEventDate": null,
+      "associatedTaxa": "Kefer",
+      "chapter": "X.",
+      "occurrenceRemarks": "Wann der Kefer stirbt/ so bleiben sie auf ihrem Faden also stehen/ und sterben mit.",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$193/canvas",
+      "image": "0194_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0194.jp2.jpg"
+    }
+  ]
+}

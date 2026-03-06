@@ -1,0 +1,55 @@
+{
+  "image": "0201_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0201.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+    "chapter": "XIV."
+  },
+  "page_context": {
+    "insect_type": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+    "chapter": "XIV."
+  },
+  "entries": [
+    {
+      "scientificName": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+      "verbatimLocality": "auf den Bäumen",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Baum= oder Blat-Kefer werden auf den Bäumen håuffiger gefunden",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$200/canvas",
+      "image": "0201_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0201.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Monath Majo",
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Maien=Kefer beschädigen die Baume und Blüten am meisten",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$200/canvas",
+      "image": "0201_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0201.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+      "verbatimLocality": null,
+      "verbatimEventDate": "Junius",
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Junius=Kefer oder Brach=Kefer",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$200/canvas",
+      "image": "0201_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0201.jp2.jpg"
+    },
+    {
+      "scientificName": "Vom Wein-Blat-Kefer, oder Julius Kefer",
+      "verbatimLocality": "Wein=Blätter",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XIV.",
+      "occurrenceRemarks": "Julius-Kefer benagen und durchlochern die Wein=Blätter gern",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$200/canvas",
+      "image": "0201_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0201.jp2.jpg"
+    }
+  ]
+}

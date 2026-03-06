@@ -1,0 +1,25 @@
+{
+  "image": "0198_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0198.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Von einer groffen Art von Erd-Schnaken ıc.",
+    "chapter": "XII."
+  },
+  "page_context": {
+    "insect_type": "Von den langschwängigen Maden im Mist-Waffer ıc?",
+    "chapter": "XIII."
+  },
+  "entries": [
+    {
+      "scientificName": "Von den lang-ſchwänkigen Maden im Mist=Waſſer/und der Fliege/so daraus wird",
+      "verbatimLocality": "an das faule Mist- oder anders Wasser",
+      "verbatimEventDate": null,
+      "associatedTaxa": null,
+      "chapter": "XIII.",
+      "occurrenceRemarks": "Fliegen legen Eier, so weiß und länglich sind, an faules Mist- oder anders Wasser",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$197/canvas",
+      "image": "0198_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0198.jp2.jpg"
+    }
+  ]
+}

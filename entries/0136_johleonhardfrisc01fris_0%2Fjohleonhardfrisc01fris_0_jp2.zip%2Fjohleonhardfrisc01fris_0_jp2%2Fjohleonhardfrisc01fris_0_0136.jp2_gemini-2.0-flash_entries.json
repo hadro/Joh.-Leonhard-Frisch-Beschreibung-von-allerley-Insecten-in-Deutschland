@@ -1,0 +1,35 @@
+{
+  "image": "0136_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0136.jp2.jpg",
+  "model": "gemini-2.0-flash",
+  "mode": "text-only",
+  "prior_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VII."
+  },
+  "page_context": {
+    "insect_type": "Vom grün=gelben und schwarz=besprengten Spannen=Måsser/und seinem Papilion. II. Platte.",
+    "chapter": "VIII."
+  },
+  "entries": [
+    {
+      "scientificName": "kleinen grauen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Früh-Jahr",
+      "associatedTaxa": null,
+      "chapter": "VIII.",
+      "occurrenceRemarks": "Sie sind im Früh-Jahr und im Herbſt da; jenesmahl ſpinnen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$135/canvas",
+      "image": "0136_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0136.jp2.jpg"
+    },
+    {
+      "scientificName": "kleinen grauen Weiden-Raupe",
+      "verbatimLocality": null,
+      "verbatimEventDate": "im Herbſt",
+      "associatedTaxa": null,
+      "chapter": "VIII.",
+      "occurrenceRemarks": "Sie sind im Früh-Jahr und im Herbſt da; jenesmahl ſpinnen",
+      "canvas_fragment": "https://iiif.archive.org/iiif/johleonhardfrisc01fris_0$135/canvas",
+      "image": "0136_johleonhardfrisc01fris_0%2Fjohleonhardfrisc01fris_0_jp2.zip%2Fjohleonhardfrisc01fris_0_jp2%2Fjohleonhardfrisc01fris_0_0136.jp2.jpg"
+    }
+  ]
+}
